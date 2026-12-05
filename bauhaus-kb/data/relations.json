@@ -1,0 +1,1979 @@
+{
+  "relations": [
+    {
+      "id": "R001",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P002",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "聘莫霍利接替伊顿主持基础课"
+    },
+    {
+      "id": "R002",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P003",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "聘康定斯基主持形式课"
+    },
+    {
+      "id": "R003",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P004",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "聘克利主持形式课"
+    },
+    {
+      "id": "R004",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P005",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "阿尔伯斯为学生后留校任教"
+    },
+    {
+      "id": "R005",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P010",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "布劳耶为早期学生，设计钢管椅"
+    },
+    {
+      "id": "R006",
+      "subject": "P014",
+      "relation": "师承/影响",
+      "object": "P005",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": "伊顿基础课由阿尔伯斯接续"
+    },
+    {
+      "id": "R007",
+      "subject": "P002",
+      "relation": "师承/影响",
+      "object": "P005",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.85,
+      "note": "莫霍利与阿尔伯斯共同推进基础课"
+    },
+    {
+      "id": "R008",
+      "subject": "P003",
+      "relation": "师承/影响",
+      "object": "P004",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.75,
+      "note": "康定斯基与克利在形式课中相互激荡"
+    },
+    {
+      "id": "R009",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P007",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.9,
+      "note": "格罗皮乌斯选择迈耶为接班人"
+    },
+    {
+      "id": "R010",
+      "subject": "P007",
+      "relation": "师承/影响",
+      "object": "P008",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.9,
+      "note": "迈耶去职后密斯接任"
+    },
+    {
+      "id": "R011",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P020",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.9,
+      "note": "包豪斯教育理念通过比尔传入乌尔姆"
+    },
+    {
+      "id": "R012",
+      "subject": "P005",
+      "relation": "师承/影响",
+      "object": "P020",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.85,
+      "note": "比尔在包豪斯受教于阿尔伯斯等"
+    },
+    {
+      "id": "R013",
+      "subject": "P020",
+      "relation": "师承/影响",
+      "object": "P021",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.9,
+      "note": "比尔聘马尔多纳多推动系统化教学"
+    },
+    {
+      "id": "R014",
+      "subject": "P020",
+      "relation": "师承/影响",
+      "object": "P022",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.85,
+      "note": "比尔与艾希共同塑造乌尔姆视觉形象"
+    },
+    {
+      "id": "R015",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P029",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.7,
+      "note": "包豪斯理念经莫霍利影响伊姆斯"
+    },
+    {
+      "id": "R016",
+      "subject": "P002",
+      "relation": "师承/影响",
+      "object": "P029",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.75,
+      "note": "莫霍利在美国传播包豪斯教育法"
+    },
+    {
+      "id": "R017",
+      "subject": "P005",
+      "relation": "师承/影响",
+      "object": "P029",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.7,
+      "note": "阿尔伯斯在黑山学院影响美国设计师"
+    },
+    {
+      "id": "R018",
+      "subject": "P002",
+      "relation": "师承/影响",
+      "object": "P031",
+      "source_ids": [
+        "S014"
+      ],
+      "confidence": 0.7,
+      "note": "包豪斯钢管家具影响贝尔托亚"
+    },
+    {
+      "id": "R019",
+      "subject": "P001",
+      "relation": "师承/影响",
+      "object": "P035",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.7,
+      "note": "格罗皮乌斯与赖特在美国现代主义论争中互动"
+    },
+    {
+      "id": "R020",
+      "subject": "P027",
+      "relation": "师承/影响",
+      "object": "P001",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.8,
+      "note": "佩夫斯纳将格罗皮乌斯写入现代设计先驱叙事"
+    },
+    {
+      "id": "R021",
+      "subject": "P026",
+      "relation": "师承/影响",
+      "object": "P001",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.8,
+      "note": "吉迪恩将包豪斯置于技术—建筑史框架"
+    },
+    {
+      "id": "R022",
+      "subject": "P001",
+      "relation": "提出/阐释",
+      "object": "C001",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.95,
+      "note": "宣言明确提出艺术与技术统一"
+    },
+    {
+      "id": "R023",
+      "subject": "P001",
+      "relation": "提出/阐释",
+      "object": "C002",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.95,
+      "note": "宣言呼唤各艺术统一于建筑"
+    },
+    {
+      "id": "R024",
+      "subject": "P001",
+      "relation": "提出/阐释",
+      "object": "C011",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.99,
+      "note": "格罗皮乌斯起草包豪斯宣言"
+    },
+    {
+      "id": "R025",
+      "subject": "P001",
+      "relation": "提出/阐释",
+      "object": "C013",
+      "source_ids": [
+        "S002"
+      ],
+      "confidence": 0.95,
+      "note": "建立工坊制度"
+    },
+    {
+      "id": "R026",
+      "subject": "P001",
+      "relation": "提出/阐释",
+      "object": "C024",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.9,
+      "note": "主张打破专业边界"
+    },
+    {
+      "id": "R027",
+      "subject": "P014",
+      "relation": "提出/阐释",
+      "object": "C012",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": "伊顿创立基础课程"
+    },
+    {
+      "id": "R028",
+      "subject": "P005",
+      "relation": "提出/阐释",
+      "object": "C019",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.95,
+      "note": "阿尔伯斯系统阐释色彩相互作用"
+    },
+    {
+      "id": "R029",
+      "subject": "P003",
+      "relation": "提出/阐释",
+      "object": "C020",
+      "source_ids": [
+        "S007"
+      ],
+      "confidence": 0.95,
+      "note": "康定斯基《点、线、面》"
+    },
+    {
+      "id": "R030",
+      "subject": "P004",
+      "relation": "提出/阐释",
+      "object": "C021",
+      "source_ids": [
+        "S008"
+      ],
+      "confidence": 0.95,
+      "note": "克利《教学速写本》"
+    },
+    {
+      "id": "R031",
+      "subject": "P007",
+      "relation": "提出/阐释",
+      "object": "C003",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.9,
+      "note": "迈耶将功能主义推向政治化"
+    },
+    {
+      "id": "R032",
+      "subject": "P007",
+      "relation": "提出/阐释",
+      "object": "C015",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.95,
+      "note": "迈耶提倡功能主义与集体主义"
+    },
+    {
+      "id": "R033",
+      "subject": "P007",
+      "relation": "提出/阐释",
+      "object": "C025",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.9,
+      "note": "主张设计服务于大众"
+    },
+    {
+      "id": "R034",
+      "subject": "P008",
+      "relation": "提出/阐释",
+      "object": "C004",
+      "source_ids": [
+        "S011"
+      ],
+      "confidence": 0.95,
+      "note": "密尔斯提出少即是多"
+    },
+    {
+      "id": "R035",
+      "subject": "P008",
+      "relation": "提出/阐释",
+      "object": "C005",
+      "source_ids": [
+        "S011"
+      ],
+      "confidence": 0.9,
+      "note": "密尔斯实践新建筑"
+    },
+    {
+      "id": "R036",
+      "subject": "P002",
+      "relation": "提出/阐释",
+      "object": "C017",
+      "source_ids": [
+        "S005"
+      ],
+      "confidence": 0.9,
+      "note": "莫霍利肯定机器美学"
+    },
+    {
+      "id": "R037",
+      "subject": "P002",
+      "relation": "提出/阐释",
+      "object": "C018",
+      "source_ids": [
+        "S005"
+      ],
+      "confidence": 0.85,
+      "note": "莫霍利的空间构成教学"
+    },
+    {
+      "id": "R038",
+      "subject": "P021",
+      "relation": "提出/阐释",
+      "object": "C022",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.95,
+      "note": "乌尔姆强调物的道德"
+    },
+    {
+      "id": "R039",
+      "subject": "P021",
+      "relation": "提出/阐释",
+      "object": "C023",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.95,
+      "note": "乌尔姆发展系统思维"
+    },
+    {
+      "id": "R040",
+      "subject": "P033",
+      "relation": "提出/阐释",
+      "object": "C006",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.9,
+      "note": "约翰逊与希区柯克命名国际主义风格"
+    },
+    {
+      "id": "R041",
+      "subject": "P035",
+      "relation": "提出/阐释",
+      "object": "C026",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.9,
+      "note": "赖特提出有机建筑"
+    },
+    {
+      "id": "R042",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A001",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R043",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A002",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R044",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A003",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R045",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A017",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R046",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A018",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R047",
+      "subject": "P001",
+      "relation": "创作/设计",
+      "object": "A030",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R048",
+      "subject": "P010",
+      "relation": "创作/设计",
+      "object": "A006",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R049",
+      "subject": "P010",
+      "relation": "创作/设计",
+      "object": "A007",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R050",
+      "subject": "P012",
+      "relation": "创作/设计",
+      "object": "A008",
+      "source_ids": [
+        "S015",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R051",
+      "subject": "P012",
+      "relation": "创作/设计",
+      "object": "A009",
+      "source_ids": [
+        "S015",
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R052",
+      "subject": "P011",
+      "relation": "创作/设计",
+      "object": "A010",
+      "source_ids": [
+        "S015",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R053",
+      "subject": "P011",
+      "relation": "创作/设计",
+      "object": "A011",
+      "source_ids": [
+        "S015"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R054",
+      "subject": "P004",
+      "relation": "创作/设计",
+      "object": "A012",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R055",
+      "subject": "P009",
+      "relation": "创作/设计",
+      "object": "A013",
+      "source_ids": [
+        "S033",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R056",
+      "subject": "P013",
+      "relation": "创作/设计",
+      "object": "A014",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R057",
+      "subject": "P006",
+      "relation": "创作/设计",
+      "object": "A015",
+      "source_ids": [
+        "S015",
+        "S034"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R058",
+      "subject": "P005",
+      "relation": "创作/设计",
+      "object": "A016",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R059",
+      "subject": "P016",
+      "relation": "创作/设计",
+      "object": "A005",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R060",
+      "subject": "P015",
+      "relation": "创作/设计",
+      "object": "A004",
+      "source_ids": [
+        "S001",
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R061",
+      "subject": "P008",
+      "relation": "创作/设计",
+      "object": "A019",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R062",
+      "subject": "P008",
+      "relation": "创作/设计",
+      "object": "A020",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R063",
+      "subject": "P008",
+      "relation": "创作/设计",
+      "object": "A021",
+      "source_ids": [
+        "S014",
+        "S017"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R064",
+      "subject": "P008",
+      "relation": "创作/设计",
+      "object": "A022",
+      "source_ids": [
+        "S014"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R065",
+      "subject": "P020",
+      "relation": "创作/设计",
+      "object": "A023",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R066",
+      "subject": "P020",
+      "relation": "创作/设计",
+      "object": "A024",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R067",
+      "subject": "P029",
+      "relation": "创作/设计",
+      "object": "A025",
+      "source_ids": [
+        "S014"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R068",
+      "subject": "P028",
+      "relation": "创作/设计",
+      "object": "A026",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.8,
+      "note": ""
+    },
+    {
+      "id": "R069",
+      "subject": "P009",
+      "relation": "创作/设计",
+      "object": "A027",
+      "source_ids": [
+        "S033"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R070",
+      "subject": "P004",
+      "relation": "创作/设计",
+      "object": "A028",
+      "source_ids": [
+        "S008"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R071",
+      "subject": "P013",
+      "relation": "创作/设计",
+      "object": "A029",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R072",
+      "subject": "P005",
+      "relation": "创作/设计",
+      "object": "A031",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R073",
+      "subject": "P002",
+      "relation": "创作/设计",
+      "object": "A032",
+      "source_ids": [
+        "S005",
+        "S006"
+      ],
+      "confidence": 0.9,
+      "note": ""
+    },
+    {
+      "id": "R074",
+      "subject": "D001",
+      "relation": "著录/引证",
+      "object": "C001",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.95,
+      "note": "宣言原文"
+    },
+    {
+      "id": "R075",
+      "subject": "D001",
+      "relation": "著录/引证",
+      "object": "C002",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.95,
+      "note": "宣言原文"
+    },
+    {
+      "id": "R076",
+      "subject": "D001",
+      "relation": "著录/引证",
+      "object": "C011",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.99,
+      "note": "宣言即此文献"
+    },
+    {
+      "id": "R077",
+      "subject": "D002",
+      "relation": "著录/引证",
+      "object": "C013",
+      "source_ids": [
+        "S002"
+      ],
+      "confidence": 0.9,
+      "note": "工坊制度阐述"
+    },
+    {
+      "id": "R078",
+      "subject": "D003",
+      "relation": "著录/引证",
+      "object": "C005",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.9,
+      "note": "新建筑与包豪斯"
+    },
+    {
+      "id": "R079",
+      "subject": "D005",
+      "relation": "著录/引证",
+      "object": "C017",
+      "source_ids": [
+        "S005"
+      ],
+      "confidence": 0.9,
+      "note": "机器美学"
+    },
+    {
+      "id": "R080",
+      "subject": "D005",
+      "relation": "著录/引证",
+      "object": "C018",
+      "source_ids": [
+        "S005"
+      ],
+      "confidence": 0.85,
+      "note": "空间构成"
+    },
+    {
+      "id": "R081",
+      "subject": "D006",
+      "relation": "著录/引证",
+      "object": "C024",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.85,
+      "note": "跨学科教育"
+    },
+    {
+      "id": "R082",
+      "subject": "D007",
+      "relation": "著录/引证",
+      "object": "C020",
+      "source_ids": [
+        "S007"
+      ],
+      "confidence": 0.99,
+      "note": "点线面理论"
+    },
+    {
+      "id": "R083",
+      "subject": "D008",
+      "relation": "著录/引证",
+      "object": "C021",
+      "source_ids": [
+        "S008"
+      ],
+      "confidence": 0.99,
+      "note": "造型元素"
+    },
+    {
+      "id": "R084",
+      "subject": "D009",
+      "relation": "著录/引证",
+      "object": "C019",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.99,
+      "note": "色彩相互作用"
+    },
+    {
+      "id": "R085",
+      "subject": "D010",
+      "relation": "著录/引证",
+      "object": "C015",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.95,
+      "note": "功能主义"
+    },
+    {
+      "id": "R086",
+      "subject": "D010",
+      "relation": "著录/引证",
+      "object": "C003",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.9,
+      "note": "形式追随功能"
+    },
+    {
+      "id": "R087",
+      "subject": "D011",
+      "relation": "著录/引证",
+      "object": "C004",
+      "source_ids": [
+        "S011"
+      ],
+      "confidence": 0.95,
+      "note": "少即是多"
+    },
+    {
+      "id": "R088",
+      "subject": "D012",
+      "relation": "著录/引证",
+      "object": "M001",
+      "source_ids": [
+        "S012"
+      ],
+      "confidence": 0.95,
+      "note": "包豪斯官方刊物"
+    },
+    {
+      "id": "R089",
+      "subject": "D013",
+      "relation": "著录/引证",
+      "object": "C006",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.85,
+      "note": "先驱叙事"
+    },
+    {
+      "id": "R090",
+      "subject": "D014",
+      "relation": "著录/引证",
+      "object": "C017",
+      "source_ids": [
+        "S028"
+      ],
+      "confidence": 0.8,
+      "note": "机械化与美学"
+    },
+    {
+      "id": "R091",
+      "subject": "D015",
+      "relation": "著录/引证",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "包豪斯编年史"
+    },
+    {
+      "id": "R092",
+      "subject": "D017",
+      "relation": "著录/引证",
+      "object": "M001",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.9,
+      "note": "政治史视角"
+    },
+    {
+      "id": "R093",
+      "subject": "D018",
+      "relation": "著录/引证",
+      "object": "C022",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.95,
+      "note": "物的道德"
+    },
+    {
+      "id": "R094",
+      "subject": "D016",
+      "relation": "著录/引证",
+      "object": "M001",
+      "source_ids": [
+        "S023"
+      ],
+      "confidence": 0.8,
+      "note": "中文通史包豪斯章"
+    },
+    {
+      "id": "R095",
+      "subject": "C010",
+      "relation": "演变/转化",
+      "object": "C001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.8,
+      "note": "表现主义→技术统一"
+    },
+    {
+      "id": "R096",
+      "subject": "C002",
+      "relation": "演变/转化",
+      "object": "C001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.85,
+      "note": "总体艺术→艺术技术统一"
+    },
+    {
+      "id": "R097",
+      "subject": "C001",
+      "relation": "演变/转化",
+      "object": "C015",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.85,
+      "note": "艺术技术统一→功能主义"
+    },
+    {
+      "id": "R098",
+      "subject": "C003",
+      "relation": "演变/转化",
+      "object": "C015",
+      "source_ids": [
+        "S010"
+      ],
+      "confidence": 0.9,
+      "note": "形式追随功能→功能主义"
+    },
+    {
+      "id": "R099",
+      "subject": "C015",
+      "relation": "演变/转化",
+      "object": "C023",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.8,
+      "note": "功能主义→系统思维"
+    },
+    {
+      "id": "R100",
+      "subject": "C023",
+      "relation": "演变/转化",
+      "object": "C022",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.85,
+      "note": "系统思维→设计道德"
+    },
+    {
+      "id": "R101",
+      "subject": "M001",
+      "relation": "演变/转化",
+      "object": "M003",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.95,
+      "note": "包豪斯→乌尔姆"
+    },
+    {
+      "id": "R102",
+      "subject": "M001",
+      "relation": "演变/转化",
+      "object": "M004",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.85,
+      "note": "包豪斯→黑山学院"
+    },
+    {
+      "id": "R103",
+      "subject": "M001",
+      "relation": "演变/转化",
+      "object": "M005",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.9,
+      "note": "包豪斯→哈佛GSD"
+    },
+    {
+      "id": "R104",
+      "subject": "M001",
+      "relation": "演变/转化",
+      "object": "M011",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.85,
+      "note": "包豪斯→国际主义风格"
+    },
+    {
+      "id": "R105",
+      "subject": "M002",
+      "relation": "演变/转化",
+      "object": "M001",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.9,
+      "note": "制造联盟→包豪斯"
+    },
+    {
+      "id": "R106",
+      "subject": "M012",
+      "relation": "演变/转化",
+      "object": "M002",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.85,
+      "note": "新艺术→制造联盟"
+    },
+    {
+      "id": "R107",
+      "subject": "M013",
+      "relation": "演变/转化",
+      "object": "M002",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.85,
+      "note": "工艺美术→制造联盟"
+    },
+    {
+      "id": "R108",
+      "subject": "M008",
+      "relation": "演变/转化",
+      "object": "M001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.75,
+      "note": "构成主义影响包豪斯"
+    },
+    {
+      "id": "R109",
+      "subject": "M007",
+      "relation": "演变/转化",
+      "object": "M001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.75,
+      "note": "风格派影响包豪斯"
+    },
+    {
+      "id": "R110",
+      "subject": "C005",
+      "relation": "演变/转化",
+      "object": "C006",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.9,
+      "note": "新建筑→国际主义风格"
+    },
+    {
+      "id": "R111",
+      "subject": "C019",
+      "relation": "演变/转化",
+      "object": "C022",
+      "source_ids": [
+        "S009",
+        "S032"
+      ],
+      "confidence": 0.7,
+      "note": "色彩教学→设计伦理（间接）"
+    },
+    {
+      "id": "R112",
+      "subject": "P035",
+      "relation": "批评/回应",
+      "object": "C005",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.8,
+      "note": "赖特批评国际式"
+    },
+    {
+      "id": "R113",
+      "subject": "P026",
+      "relation": "批评/回应",
+      "object": "C006",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.85,
+      "note": "佩夫斯纳反思先驱叙事"
+    },
+    {
+      "id": "R114",
+      "subject": "C028",
+      "relation": "批评/回应",
+      "object": "C006",
+      "source_ids": [
+        "S026"
+      ],
+      "confidence": 0.8,
+      "note": "反设计批判国际主义"
+    },
+    {
+      "id": "R115",
+      "subject": "P019",
+      "relation": "批评/回应",
+      "object": "M001",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.7,
+      "note": "纳粹对包豪斯的批评（对照）"
+    },
+    {
+      "id": "R116",
+      "subject": "P007",
+      "relation": "批评/回应",
+      "object": "P001",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.8,
+      "note": "迈耶批评格罗皮乌斯的美学化倾向"
+    },
+    {
+      "id": "R117",
+      "subject": "P021",
+      "relation": "批评/回应",
+      "object": "P020",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.8,
+      "note": "马尔多纳多批评比尔的艺术家取向"
+    },
+    {
+      "id": "R118",
+      "subject": "P001",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.99,
+      "note": "1919–1928任校长"
+    },
+    {
+      "id": "R119",
+      "subject": "P002",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1923–1928任形式大师"
+    },
+    {
+      "id": "R120",
+      "subject": "P003",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1922–1933任教"
+    },
+    {
+      "id": "R121",
+      "subject": "P004",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1921–1931任教"
+    },
+    {
+      "id": "R122",
+      "subject": "P005",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1920–1933任教"
+    },
+    {
+      "id": "R123",
+      "subject": "P006",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S034"
+      ],
+      "confidence": 0.9,
+      "note": "1920s–1933织造工坊"
+    },
+    {
+      "id": "R124",
+      "subject": "P007",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1928–1930任校长"
+    },
+    {
+      "id": "R125",
+      "subject": "P008",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1930–1933任校长"
+    },
+    {
+      "id": "R126",
+      "subject": "P009",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1925–1930任教"
+    },
+    {
+      "id": "R127",
+      "subject": "P010",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1920–1928任教"
+    },
+    {
+      "id": "R128",
+      "subject": "P011",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S035"
+      ],
+      "confidence": 0.9,
+      "note": "1924–1928金属工坊"
+    },
+    {
+      "id": "R129",
+      "subject": "P012",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.9,
+      "note": "1920s金属工坊"
+    },
+    {
+      "id": "R130",
+      "subject": "P013",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1921–1929任教"
+    },
+    {
+      "id": "R131",
+      "subject": "P014",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1919–1923任教"
+    },
+    {
+      "id": "R132",
+      "subject": "P015",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": "1919–1933任教"
+    },
+    {
+      "id": "R133",
+      "subject": "P016",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.9,
+      "note": "1920–1927任教"
+    },
+    {
+      "id": "R134",
+      "subject": "P017",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.85,
+      "note": "色彩顾问"
+    },
+    {
+      "id": "R135",
+      "subject": "P018",
+      "relation": "任教/任职",
+      "object": "M001",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.85,
+      "note": "任教"
+    },
+    {
+      "id": "R136",
+      "subject": "P001",
+      "relation": "任教/任职",
+      "object": "M005",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.95,
+      "note": "1937–1952哈佛任教"
+    },
+    {
+      "id": "R137",
+      "subject": "P002",
+      "relation": "任教/任职",
+      "object": "M004",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.9,
+      "note": "黑山学院任教"
+    },
+    {
+      "id": "R138",
+      "subject": "P005",
+      "relation": "任教/任职",
+      "object": "M004",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.9,
+      "note": "黑山学院任教"
+    },
+    {
+      "id": "R139",
+      "subject": "P020",
+      "relation": "任教/任职",
+      "object": "M003",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.99,
+      "note": "1953–1956乌尔姆校长"
+    },
+    {
+      "id": "R140",
+      "subject": "P021",
+      "relation": "任教/任职",
+      "object": "M003",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.95,
+      "note": "1954–1967任教"
+    },
+    {
+      "id": "R141",
+      "subject": "P022",
+      "relation": "任教/任职",
+      "object": "M003",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.95,
+      "note": "1954–1966任教"
+    },
+    {
+      "id": "R142",
+      "subject": "P023",
+      "relation": "任教/任职",
+      "object": "M003",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.9,
+      "note": "共同创始人"
+    },
+    {
+      "id": "R143",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V001",
+      "source_ids": [
+        "S001"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R144",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V002",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R145",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V003",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R146",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V004",
+      "source_ids": [
+        "S017"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R147",
+      "subject": "P007",
+      "relation": "成员/参与",
+      "object": "V005",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R148",
+      "subject": "P008",
+      "relation": "成员/参与",
+      "object": "V006",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R149",
+      "subject": "P008",
+      "relation": "成员/参与",
+      "object": "V007",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R150",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V008",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R151",
+      "subject": "P001",
+      "relation": "成员/参与",
+      "object": "V009",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R152",
+      "subject": "P002",
+      "relation": "成员/参与",
+      "object": "V010",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R153",
+      "subject": "P023",
+      "relation": "成员/参与",
+      "object": "V012",
+      "source_ids": [
+        "S036"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R154",
+      "subject": "P020",
+      "relation": "成员/参与",
+      "object": "V013",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R155",
+      "subject": "P024",
+      "relation": "成员/参与",
+      "object": "V012",
+      "source_ids": [
+        "S036"
+      ],
+      "confidence": 0.8,
+      "note": ""
+    },
+    {
+      "id": "R156",
+      "subject": "P025",
+      "relation": "成员/参与",
+      "object": "V012",
+      "source_ids": [
+        "S036"
+      ],
+      "confidence": 0.8,
+      "note": ""
+    },
+    {
+      "id": "R157",
+      "subject": "M001",
+      "relation": "成员/参与",
+      "object": "V001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R158",
+      "subject": "M001",
+      "relation": "成员/参与",
+      "object": "V003",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R159",
+      "subject": "M001",
+      "relation": "成员/参与",
+      "object": "V007",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.95,
+      "note": ""
+    },
+    {
+      "id": "R160",
+      "subject": "M003",
+      "relation": "成员/参与",
+      "object": "V012",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R161",
+      "subject": "M003",
+      "relation": "成员/参与",
+      "object": "V014",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.99,
+      "note": ""
+    },
+    {
+      "id": "R162",
+      "subject": "M001",
+      "relation": "传播/转移",
+      "object": "V011",
+      "source_ids": [
+        "S003",
+        "S006"
+      ],
+      "confidence": 0.9,
+      "note": "包豪斯人才移居美国"
+    },
+    {
+      "id": "R163",
+      "subject": "P001",
+      "relation": "传播/转移",
+      "object": "V011",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.9,
+      "note": "格罗皮乌斯移居美国"
+    },
+    {
+      "id": "R164",
+      "subject": "P002",
+      "relation": "传播/转移",
+      "object": "V011",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.9,
+      "note": "莫霍利移居美国"
+    },
+    {
+      "id": "R165",
+      "subject": "P005",
+      "relation": "传播/转移",
+      "object": "V011",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.9,
+      "note": "阿尔伯斯移居美国"
+    },
+    {
+      "id": "R166",
+      "subject": "P010",
+      "relation": "传播/转移",
+      "object": "V011",
+      "source_ids": [
+        "S014"
+      ],
+      "confidence": 0.9,
+      "note": "布劳耶移居美国"
+    },
+    {
+      "id": "R167",
+      "subject": "M001",
+      "relation": "传播/转移",
+      "object": "M005",
+      "source_ids": [
+        "S003"
+      ],
+      "confidence": 0.9,
+      "note": "理念进入哈佛"
+    },
+    {
+      "id": "R168",
+      "subject": "M001",
+      "relation": "传播/转移",
+      "object": "M006",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.85,
+      "note": "理念进入IIT"
+    },
+    {
+      "id": "R169",
+      "subject": "M001",
+      "relation": "传播/转移",
+      "object": "M003",
+      "source_ids": [
+        "S030"
+      ],
+      "confidence": 0.95,
+      "note": "理念进入乌尔姆"
+    },
+    {
+      "id": "R170",
+      "subject": "P002",
+      "relation": "传播/转移",
+      "object": "M004",
+      "source_ids": [
+        "S006"
+      ],
+      "confidence": 0.9,
+      "note": "莫霍利在黑山学院"
+    },
+    {
+      "id": "R171",
+      "subject": "P005",
+      "relation": "传播/转移",
+      "object": "M004",
+      "source_ids": [
+        "S009"
+      ],
+      "confidence": 0.9,
+      "note": "阿尔伯斯在黑山学院"
+    },
+    {
+      "id": "R172",
+      "subject": "P001",
+      "relation": "传播/转移",
+      "object": "M015",
+      "source_ids": [
+        "S013"
+      ],
+      "confidence": 0.85,
+      "note": "包豪斯档案保存"
+    },
+    {
+      "id": "R173",
+      "subject": "M001",
+      "relation": "传播/转移",
+      "object": "M016",
+      "source_ids": [
+        "S014"
+      ],
+      "confidence": 0.85,
+      "note": "MoMA收藏与展览传播"
+    },
+    {
+      "id": "R174",
+      "subject": "D013",
+      "relation": "著录/引证",
+      "object": "D001",
+      "source_ids": [
+        "S027"
+      ],
+      "confidence": 0.8,
+      "note": ""
+    },
+    {
+      "id": "R175",
+      "subject": "D015",
+      "relation": "著录/引证",
+      "object": "D001",
+      "source_ids": [
+        "S021"
+      ],
+      "confidence": 0.85,
+      "note": ""
+    },
+    {
+      "id": "R176",
+      "subject": "D017",
+      "relation": "著录/引证",
+      "object": "D001",
+      "source_ids": [
+        "S019"
+      ],
+      "confidence": 0.85,
+      "note": ""
+    },
+    {
+      "id": "R177",
+      "subject": "D016",
+      "relation": "著录/引证",
+      "object": "D001",
+      "source_ids": [
+        "S023"
+      ],
+      "confidence": 0.8,
+      "note": ""
+    },
+    {
+      "id": "R178",
+      "subject": "D018",
+      "relation": "著录/引证",
+      "object": "D003",
+      "source_ids": [
+        "S032"
+      ],
+      "confidence": 0.75,
+      "note": ""
+    }
+  ],
+  "count": 178
+}

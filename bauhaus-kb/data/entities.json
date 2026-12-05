@@ -1,0 +1,2334 @@
+{
+  "entities": [
+    {
+      "id": "P001",
+      "type": "person",
+      "name_zh": "沃尔特·格罗皮乌斯",
+      "name_orig": "Walter Gropius",
+      "birth": 1883,
+      "death": 1969,
+      "nationality": "德国/美国",
+      "roles": [
+        "创始人",
+        "建筑师",
+        "教育家"
+      ],
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P002",
+      "type": "person",
+      "name_zh": "拉斯洛·莫霍利-纳吉",
+      "name_orig": "László Moholy-Nagy",
+      "birth": 1895,
+      "death": 1946,
+      "nationality": "匈牙利/美国",
+      "roles": [
+        "形式大师",
+        "摄影师",
+        "教育家"
+      ],
+      "source_ids": [
+        "S005",
+        "S006",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P003",
+      "type": "person",
+      "name_zh": "瓦西里·康定斯基",
+      "name_orig": "Wassily Kandinsky",
+      "birth": 1866,
+      "death": 1944,
+      "nationality": "俄国/德国",
+      "roles": [
+        "形式大师",
+        "画家",
+        "理论家"
+      ],
+      "source_ids": [
+        "S007",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P004",
+      "type": "person",
+      "name_zh": "保罗·克利",
+      "name_orig": "Paul Klee",
+      "birth": 1879,
+      "death": 1940,
+      "nationality": "瑞士/德国",
+      "roles": [
+        "形式大师",
+        "画家",
+        "教育家"
+      ],
+      "source_ids": [
+        "S008",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P005",
+      "type": "person",
+      "name_zh": "约瑟夫·阿尔伯斯",
+      "name_orig": "Josef Albers",
+      "birth": 1888,
+      "death": 1976,
+      "nationality": "德国/美国",
+      "roles": [
+        "形式大师",
+        "色彩理论家",
+        "教育家"
+      ],
+      "source_ids": [
+        "S009",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P006",
+      "type": "person",
+      "name_zh": "安妮·阿尔伯斯",
+      "name_orig": "Anni Albers",
+      "birth": 1899,
+      "death": 1994,
+      "nationality": "德国/美国",
+      "roles": [
+        "纺织艺术家",
+        "设计师"
+      ],
+      "source_ids": [
+        "S015",
+        "S017",
+        "S034"
+      ]
+    },
+    {
+      "id": "P007",
+      "type": "person",
+      "name_zh": "汉内斯·迈耶",
+      "name_orig": "Hannes Meyer",
+      "birth": 1889,
+      "death": 1954,
+      "nationality": "瑞士",
+      "roles": [
+        "第二任校长",
+        "建筑师",
+        "马克思主义者"
+      ],
+      "source_ids": [
+        "S010",
+        "S019",
+        "S021"
+      ]
+    },
+    {
+      "id": "P008",
+      "type": "person",
+      "name_zh": "路德维希·密斯·凡·德·罗",
+      "name_orig": "Ludwig Mies van der Rohe",
+      "birth": 1886,
+      "death": 1969,
+      "nationality": "德国/美国",
+      "roles": [
+        "第三任校长",
+        "建筑师"
+      ],
+      "source_ids": [
+        "S011",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P009",
+      "type": "person",
+      "name_zh": "赫伯特·拜耶",
+      "name_orig": "Herbert Bayer",
+      "birth": 1900,
+      "death": 1985,
+      "nationality": "奥地利/美国",
+      "roles": [
+        "平面设计师",
+        "字体设计师"
+      ],
+      "source_ids": [
+        "S017",
+        "S021",
+        "S033"
+      ]
+    },
+    {
+      "id": "P010",
+      "type": "person",
+      "name_zh": "马塞尔·布劳耶",
+      "name_orig": "Marcel Breuer",
+      "birth": 1902,
+      "death": 1981,
+      "nationality": "匈牙利/美国",
+      "roles": [
+        "家具设计师",
+        "建筑师"
+      ],
+      "source_ids": [
+        "S014",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P011",
+      "type": "person",
+      "name_zh": "玛丽安娜·布兰特",
+      "name_orig": "Marianne Brandt",
+      "birth": 1893,
+      "death": 1983,
+      "nationality": "德国",
+      "roles": [
+        "金属工艺师",
+        "产品设计师"
+      ],
+      "source_ids": [
+        "S015",
+        "S017",
+        "S035"
+      ]
+    },
+    {
+      "id": "P012",
+      "type": "person",
+      "name_zh": "威廉·瓦根费尔德",
+      "name_orig": "William Wagenfeld",
+      "birth": 1900,
+      "death": 1990,
+      "nationality": "德国",
+      "roles": [
+        "产品设计师",
+        "金工师"
+      ],
+      "source_ids": [
+        "S015",
+        "S017"
+      ]
+    },
+    {
+      "id": "P013",
+      "type": "person",
+      "name_zh": "奥斯卡·施莱默",
+      "name_orig": "Oskar Schlemmer",
+      "birth": 1888,
+      "death": 1943,
+      "nationality": "德国",
+      "roles": [
+        "舞台大师",
+        "画家",
+        "编舞"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P014",
+      "type": "person",
+      "name_zh": "约翰内斯·伊顿",
+      "name_orig": "Johannes Itten",
+      "birth": 1888,
+      "death": 1967,
+      "nationality": "瑞士",
+      "roles": [
+        "形式大师",
+        "色彩理论家"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P015",
+      "type": "person",
+      "name_zh": "利奥内尔·费宁格",
+      "name_orig": "Lyonel Feininger",
+      "birth": 1871,
+      "death": 1956,
+      "nationality": "德国/美国",
+      "roles": [
+        "形式大师",
+        "画家",
+        "版画家"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P016",
+      "type": "person",
+      "name_zh": "格奥尔格·穆赫",
+      "name_orig": "Georg Muche",
+      "birth": 1895,
+      "death": 1987,
+      "nationality": "德国",
+      "roles": [
+        "形式大师",
+        "画家"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "P017",
+      "type": "person",
+      "name_zh": "欣尼克·舍佩尔",
+      "name_orig": "Hinnerk Scheper",
+      "birth": 1897,
+      "death": 1957,
+      "nationality": "德国",
+      "roles": [
+        "色彩顾问",
+        "壁画师"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "P018",
+      "type": "person",
+      "name_zh": "阿尔弗雷德·阿恩特",
+      "name_orig": "Alfred Arndt",
+      "birth": 1898,
+      "death": 1976,
+      "nationality": "德国",
+      "roles": [
+        "建筑师",
+        "壁画师"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "P019",
+      "type": "person",
+      "name_zh": "古斯塔夫·哈森普夫卢格",
+      "name_orig": "Gustav Hassenpflug",
+      "birth": 1907,
+      "death": 1977,
+      "nationality": "德国",
+      "roles": [
+        "平面设计师"
+      ],
+      "source_ids": [
+        "S033"
+      ]
+    },
+    {
+      "id": "P020",
+      "type": "person",
+      "name_zh": "马克斯·比尔",
+      "name_orig": "Max Bill",
+      "birth": 1908,
+      "death": 1994,
+      "nationality": "瑞士",
+      "roles": [
+        "包豪斯校友",
+        "乌尔姆创始校长",
+        "设计师"
+      ],
+      "source_ids": [
+        "S030",
+        "S031",
+        "S017"
+      ]
+    },
+    {
+      "id": "P021",
+      "type": "person",
+      "name_zh": "托马斯·马尔多纳多",
+      "name_orig": "Tomás Maldonado",
+      "birth": 1922,
+      "death": 2018,
+      "nationality": "阿根廷/德国",
+      "roles": [
+        "乌尔姆理论家",
+        "设计师"
+      ],
+      "source_ids": [
+        "S030",
+        "S032"
+      ]
+    },
+    {
+      "id": "P022",
+      "type": "person",
+      "name_zh": "奥特尔·艾希",
+      "name_orig": "Otl Aicher",
+      "birth": 1922,
+      "death": 1991,
+      "nationality": "德国",
+      "roles": [
+        "乌尔姆平面设计教授",
+        "系统化设计"
+      ],
+      "source_ids": [
+        "S030",
+        "S032"
+      ]
+    },
+    {
+      "id": "P023",
+      "type": "person",
+      "name_zh": "英格·朔尔",
+      "name_orig": "Inge Scholl",
+      "birth": 1917,
+      "death": 1998,
+      "nationality": "德国",
+      "roles": [
+        "乌尔姆设计学院共同创始人"
+      ],
+      "source_ids": [
+        "S036",
+        "S030"
+      ]
+    },
+    {
+      "id": "P024",
+      "type": "person",
+      "name_zh": "汉斯·朔尔",
+      "name_orig": "Hans Scholl",
+      "birth": 1918,
+      "death": 1943,
+      "nationality": "德国",
+      "roles": [
+        "白玫瑰成员",
+        "英格之弟"
+      ],
+      "source_ids": [
+        "S036"
+      ]
+    },
+    {
+      "id": "P025",
+      "type": "person",
+      "name_zh": "索菲·朔尔",
+      "name_orig": "Sophie Scholl",
+      "birth": 1921,
+      "death": 1943,
+      "nationality": "德国",
+      "roles": [
+        "白玫瑰成员",
+        "英格之妹"
+      ],
+      "source_ids": [
+        "S036"
+      ]
+    },
+    {
+      "id": "P026",
+      "type": "person",
+      "name_zh": "尼古拉斯·佩夫斯纳",
+      "name_orig": "Nikolaus Pevsner",
+      "birth": 1902,
+      "death": 1983,
+      "nationality": "英国",
+      "roles": [
+        "设计史家"
+      ],
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "P027",
+      "type": "person",
+      "name_zh": "西格弗里德·吉迪恩",
+      "name_orig": "Sigfried Giedion",
+      "birth": 1888,
+      "death": 1968,
+      "nationality": "瑞士",
+      "roles": [
+        "建筑史家",
+        "CIAM秘书"
+      ],
+      "source_ids": [
+        "S028"
+      ]
+    },
+    {
+      "id": "P028",
+      "type": "person",
+      "name_zh": "约翰·伊顿（学生）",
+      "name_orig": "Johannes Itten",
+      "birth": null,
+      "death": null,
+      "nationality": "瑞士",
+      "roles": [
+        "基础课程创始人"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "P029",
+      "type": "person",
+      "name_zh": "查尔斯·伊姆斯",
+      "name_orig": "Charles Eames",
+      "birth": 1907,
+      "death": 1978,
+      "nationality": "美国",
+      "roles": [
+        "设计师",
+        "建筑师"
+      ],
+      "source_ids": [
+        "S014",
+        "S006"
+      ]
+    },
+    {
+      "id": "P030",
+      "type": "person",
+      "name_zh": "雷·伊姆斯",
+      "name_orig": "Ray Eames",
+      "birth": 1912,
+      "death": 1988,
+      "nationality": "美国",
+      "roles": [
+        "设计师"
+      ],
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "P031",
+      "type": "person",
+      "name_zh": "哈里·贝尔托亚",
+      "name_orig": "Harry Bertoia",
+      "birth": 1915,
+      "death": 1978,
+      "nationality": "意大利/美国",
+      "roles": [
+        "家具设计师",
+        "雕塑家"
+      ],
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "P031b",
+      "type": "person",
+      "name_zh": "弗洛伦斯·诺尔",
+      "name_orig": "Florence Knoll",
+      "birth": 1917,
+      "death": 2019,
+      "nationality": "美国",
+      "roles": [
+        "家具设计师",
+        "室内设计师"
+      ],
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "P032",
+      "type": "person",
+      "name_zh": "沃尔特·格罗皮乌斯（哈佛）",
+      "name_orig": "Walter Gropius",
+      "birth": null,
+      "death": null,
+      "nationality": "美国",
+      "roles": [
+        "哈佛设计研究生院主任"
+      ],
+      "source_ids": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "id": "P033",
+      "type": "person",
+      "name_zh": "菲利普·约翰逊",
+      "name_orig": "Philip Johnson",
+      "birth": 1906,
+      "death": 2005,
+      "nationality": "美国",
+      "roles": [
+        "建筑师",
+        "批评家"
+      ],
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "P034",
+      "type": "person",
+      "name_zh": "亨利-罗素·希区柯克",
+      "name_orig": "Henry-Russell Hitchcock",
+      "birth": 1903,
+      "death": 1987,
+      "nationality": "美国",
+      "roles": [
+        "建筑史家",
+        "批评家"
+      ],
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "P035",
+      "type": "person",
+      "name_zh": "弗兰克·劳埃德·赖特",
+      "name_orig": "Frank Lloyd Wright",
+      "birth": 1867,
+      "death": 1959,
+      "nationality": "美国",
+      "roles": [
+        "建筑师",
+        "有机建筑倡导者"
+      ],
+      "source_ids": [
+        "S027",
+        "S028"
+      ]
+    },
+    {
+      "id": "P036",
+      "type": "person",
+      "name_zh": "勒·柯布西耶",
+      "name_orig": "Le Corbusier",
+      "birth": 1887,
+      "death": 1965,
+      "nationality": "瑞士/法国",
+      "roles": [
+        "建筑师",
+        "现代主义代表"
+      ],
+      "source_ids": [
+        "S028",
+        "S029"
+      ]
+    },
+    {
+      "id": "P037",
+      "type": "person",
+      "name_zh": "汉斯·迈耶（学生）",
+      "name_orig": "Hans Meyer",
+      "birth": null,
+      "death": null,
+      "nationality": "德国",
+      "roles": [
+        "包豪斯学生"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "P038",
+      "type": "person",
+      "name_zh": "伊莎贝拉·邓恩",
+      "name_orig": "Isabell Dünne",
+      "birth": null,
+      "death": null,
+      "nationality": "德国",
+      "roles": [
+        "包豪斯纺织工坊"
+      ],
+      "source_ids": [
+        "S034"
+      ]
+    },
+    {
+      "id": "P039",
+      "type": "person",
+      "name_zh": "利奥·齐灵斯基",
+      "name_orig": "Léo Salkind",
+      "birth": null,
+      "death": null,
+      "nationality": "德国",
+      "roles": [
+        "包豪斯金属工坊"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "P040",
+      "type": "person",
+      "name_zh": "赫尔伯特·拜尔（学生）",
+      "name_orig": "Herbert Bayer",
+      "birth": null,
+      "death": null,
+      "nationality": "奥地利",
+      "roles": [
+        "包豪斯印刷工坊"
+      ],
+      "source_ids": [
+        "S033"
+      ]
+    },
+    {
+      "id": "P041",
+      "type": "person",
+      "name_zh": "阿尔贝特·施佩尔",
+      "name_orig": "Albert Speer",
+      "birth": null,
+      "death": null,
+      "nationality": "德国",
+      "roles": [
+        "纳粹建筑师（对照）"
+      ],
+      "source_ids": [
+        "S019"
+      ]
+    },
+    {
+      "id": "P042",
+      "type": "person",
+      "name_zh": "瓦尔特·格罗皮乌斯（柏林）",
+      "name_orig": "Walter Gropius",
+      "birth": null,
+      "death": null,
+      "nationality": "德国",
+      "roles": [
+        "晚期职业"
+      ],
+      "source_ids": [
+        "S021"
+      ]
+    },
+    {
+      "id": "P043",
+      "type": "person",
+      "name_zh": "马克斯·比尔（学生）",
+      "name_orig": "Max Bill",
+      "birth": null,
+      "death": null,
+      "nationality": "瑞士",
+      "roles": [
+        "包豪斯学生"
+      ],
+      "source_ids": [
+        "S030"
+      ]
+    },
+    {
+      "id": "A001",
+      "type": "artifact",
+      "name_zh": "包豪斯德绍校舍",
+      "name_orig": "Bauhaus Dessau Building",
+      "year": 1925,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑",
+      "collection": "德绍，现为联合国教科文组织世界遗产",
+      "source_ids": [
+        "S014",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A002",
+      "type": "artifact",
+      "name_zh": "法古斯工厂",
+      "name_orig": "Fagus Factory",
+      "year": 1911,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑",
+      "collection": "阿尔费尔德；格罗皮乌斯与阿道夫·迈耶",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A003",
+      "type": "artifact",
+      "name_zh": "大师住宅",
+      "name_orig": "Meisterhäuser",
+      "year": 1925,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑",
+      "collection": "德绍",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A004",
+      "type": "artifact",
+      "name_zh": "魏玛包豪斯宣言封面",
+      "name_orig": "Bauhaus Manifesto woodcut",
+      "year": 1919,
+      "creator_ids": [
+        "P015"
+      ],
+      "medium": "平面/版画",
+      "collection": "费宁格木刻",
+      "source_ids": [
+        "S001",
+        "S017"
+      ]
+    },
+    {
+      "id": "A005",
+      "type": "artifact",
+      "name_zh": "霍恩街住宅",
+      "name_orig": "Haus am Horn",
+      "year": 1923,
+      "creator_ids": [
+        "P016"
+      ],
+      "medium": "建筑/样板间",
+      "collection": "魏玛；包豪斯首次展览",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A006",
+      "type": "artifact",
+      "name_zh": "瓦西里椅（B3俱乐部椅）",
+      "name_orig": "Wassily Chair / Club Chair B3",
+      "year": 1925,
+      "creator_ids": [
+        "P010"
+      ],
+      "medium": "家具",
+      "collection": "钢管皮革；纽约MoMA藏",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A007",
+      "type": "artifact",
+      "name_zh": "切斯卡椅",
+      "name_orig": "Cesca Chair",
+      "year": 1928,
+      "creator_ids": [
+        "P010"
+      ],
+      "medium": "家具",
+      "collection": "钢管与藤编",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A008",
+      "type": "artifact",
+      "name_zh": "MT8黄铜台灯",
+      "name_orig": "MT8 Lamp",
+      "year": 1924,
+      "creator_ids": [
+        "P012"
+      ],
+      "medium": "产品/灯具",
+      "collection": "包豪斯金属工坊",
+      "source_ids": [
+        "S015",
+        "S017"
+      ]
+    },
+    {
+      "id": "A009",
+      "type": "artifact",
+      "name_zh": "康登床头灯",
+      "name_orig": "Kandem Bedside Lamp",
+      "year": 1927,
+      "creator_ids": [
+        "P012"
+      ],
+      "medium": "产品/灯具",
+      "collection": "包豪斯与Kandem合作",
+      "source_ids": [
+        "S015",
+        "S017"
+      ]
+    },
+    {
+      "id": "A010",
+      "type": "artifact",
+      "name_zh": "布兰特茶壶",
+      "name_orig": "Tea Infuser by Marianne Brandt",
+      "year": 1924,
+      "creator_ids": [
+        "P011"
+      ],
+      "medium": "金属器物",
+      "collection": "包豪斯金属工坊",
+      "source_ids": [
+        "S015",
+        "S017"
+      ]
+    },
+    {
+      "id": "A011",
+      "type": "artifact",
+      "name_zh": "科布灯",
+      "name_orig": "Kobe Lamp",
+      "year": 1926,
+      "creator_ids": [
+        "P011"
+      ],
+      "medium": "灯具",
+      "collection": "包豪斯金属工坊",
+      "source_ids": [
+        "S015"
+      ]
+    },
+    {
+      "id": "A012",
+      "type": "artifact",
+      "name_zh": "包豪斯象棋",
+      "name_orig": "Bauhaus Chess Set",
+      "year": 1924,
+      "creator_ids": [
+        "P004"
+      ],
+      "medium": "棋子/工艺",
+      "collection": "克利设计，木制",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A013",
+      "type": "artifact",
+      "name_zh": "通用字母表",
+      "name_orig": "Universal Alphabet",
+      "year": 1925,
+      "creator_ids": [
+        "P009"
+      ],
+      "medium": "字体/平面",
+      "collection": "包豪斯印刷工坊",
+      "source_ids": [
+        "S033",
+        "S017"
+      ]
+    },
+    {
+      "id": "A014",
+      "type": "artifact",
+      "name_zh": "三角芭蕾",
+      "name_orig": "Triadic Ballet",
+      "year": 1922,
+      "creator_ids": [
+        "P013"
+      ],
+      "medium": "舞台/表演",
+      "collection": "施莱默编导",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A015",
+      "type": "artifact",
+      "name_zh": "安妮·阿尔伯斯织物",
+      "name_orig": "Anni Albers Textiles",
+      "year": 1920,
+      "creator_ids": [
+        "P006"
+      ],
+      "medium": "纺织",
+      "collection": "包豪斯织造工坊",
+      "source_ids": [
+        "S015",
+        "S034"
+      ]
+    },
+    {
+      "id": "A016",
+      "type": "artifact",
+      "name_zh": "约瑟夫·阿尔伯斯玻璃画",
+      "name_orig": "Josef Albers Glass Paintings",
+      "year": 1920,
+      "creator_ids": [
+        "P005"
+      ],
+      "medium": "玻璃工艺",
+      "collection": "包豪斯玻璃工坊",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "A017",
+      "type": "artifact",
+      "name_zh": "萨默费尔德住宅",
+      "name_orig": "Sommerfeld House",
+      "year": 1920,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑/室内",
+      "collection": "柏林；整体艺术作品",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "A018",
+      "type": "artifact",
+      "name_zh": "ADGB工会学校",
+      "name_orig": "ADGB Trade Union School",
+      "year": 1928,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑",
+      "collection": "贝尔瑙；格罗皮乌斯与汉斯·迈耶",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "A019",
+      "type": "artifact",
+      "name_zh": "巴塞罗那德国馆",
+      "name_orig": "Barcelona Pavilion",
+      "year": 1929,
+      "creator_ids": [
+        "P008"
+      ],
+      "medium": "建筑",
+      "collection": "巴塞罗那国际博览会",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A020",
+      "type": "artifact",
+      "name_zh": "图根哈特别墅",
+      "name_orig": "Tugendhat House",
+      "year": 1930,
+      "creator_ids": [
+        "P008"
+      ],
+      "medium": "建筑",
+      "collection": "布尔诺",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "A021",
+      "type": "artifact",
+      "name_zh": "西格拉姆大厦",
+      "name_orig": "Seagram Building",
+      "year": 1958,
+      "creator_ids": [
+        "P008"
+      ],
+      "medium": "建筑",
+      "collection": "纽约；与菲利普·约翰逊合作",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A022",
+      "type": "artifact",
+      "name_zh": "伊利诺伊理工学院皇冠厅",
+      "name_orig": "Crown Hall, IIT",
+      "year": 1956,
+      "creator_ids": [
+        "P008"
+      ],
+      "medium": "建筑",
+      "collection": "芝加哥",
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "A023",
+      "type": "artifact",
+      "name_zh": "乌尔姆设计学院校舍",
+      "name_orig": "Ulm School of Design Building",
+      "year": 1953,
+      "creator_ids": [
+        "P020"
+      ],
+      "medium": "建筑",
+      "collection": "乌尔姆；马克斯·比尔设计",
+      "source_ids": [
+        "S030",
+        "S031"
+      ]
+    },
+    {
+      "id": "A024",
+      "type": "artifact",
+      "name_zh": "乌尔姆凳",
+      "name_orig": "Ulmer Hocker",
+      "year": 1954,
+      "creator_ids": [
+        "P020"
+      ],
+      "medium": "家具",
+      "collection": "乌尔姆设计学院",
+      "source_ids": [
+        "S030",
+        "S032"
+      ]
+    },
+    {
+      "id": "A025",
+      "type": "artifact",
+      "name_zh": "伊姆斯躺椅",
+      "name_orig": "Eames Lounge Chair",
+      "year": 1956,
+      "creator_ids": [
+        "P029"
+      ],
+      "medium": "家具",
+      "collection": "美国现代主义代表",
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "A026",
+      "type": "artifact",
+      "name_zh": "包豪斯建筑游戏",
+      "name_orig": "Bauhaus Building Blocks",
+      "year": 1920,
+      "creator_ids": [
+        "P028"
+      ],
+      "medium": "玩具/教育",
+      "collection": "伊顿与阿尔伯斯基础课",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "A027",
+      "type": "artifact",
+      "name_zh": "包豪斯展览海报",
+      "name_orig": "Bauhaus Exhibition Poster",
+      "year": 1923,
+      "creator_ids": [
+        "P009"
+      ],
+      "medium": "平面",
+      "collection": "魏玛包豪斯展",
+      "source_ids": [
+        "S033"
+      ]
+    },
+    {
+      "id": "A028",
+      "type": "artifact",
+      "name_zh": "克利的《教学速写本》图版",
+      "name_orig": "Pedagogical Sketchbook Plates",
+      "year": 1925,
+      "creator_ids": [
+        "P004"
+      ],
+      "medium": "图版/教学",
+      "collection": "造型元素分析",
+      "source_ids": [
+        "S008"
+      ]
+    },
+    {
+      "id": "A029",
+      "type": "artifact",
+      "name_zh": "包豪斯舞台剧《团体》",
+      "name_orig": "Der Gruppenprozess",
+      "year": 1927,
+      "creator_ids": [
+        "P013"
+      ],
+      "medium": "舞台",
+      "collection": "包豪斯舞台工坊",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "A030",
+      "type": "artifact",
+      "name_zh": "德绍包豪斯校舍玻璃幕墙",
+      "name_orig": "Bauhaus Glass Curtain Wall",
+      "year": 1926,
+      "creator_ids": [
+        "P001"
+      ],
+      "medium": "建筑构件",
+      "collection": "德绍",
+      "source_ids": [
+        "S014",
+        "S017"
+      ]
+    },
+    {
+      "id": "A031",
+      "type": "artifact",
+      "name_zh": "阿尔伯斯的《向方块致敬》",
+      "name_orig": "Homage to the Square",
+      "year": 1949,
+      "creator_ids": [
+        "P005"
+      ],
+      "medium": "绘画",
+      "collection": "色块系列",
+      "source_ids": [
+        "S009"
+      ]
+    },
+    {
+      "id": "A032",
+      "type": "artifact",
+      "name_zh": "莫霍利-纳吉的光塑",
+      "name_orig": "Light Modulator",
+      "year": 1930,
+      "creator_ids": [
+        "P002"
+      ],
+      "medium": "装置/摄影",
+      "collection": "动态光艺术",
+      "source_ids": [
+        "S005",
+        "S006"
+      ]
+    },
+    {
+      "id": "C001",
+      "type": "concept",
+      "name_zh": "艺术与技术统一",
+      "name_orig": "Unity of Art and Technology",
+      "definition": "技术与艺术在新的统一中结合",
+      "proposer_ids": [
+        "P001"
+      ],
+      "period": "1919–1933",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S017"
+      ]
+    },
+    {
+      "id": "C002",
+      "type": "concept",
+      "name_zh": "总体艺术",
+      "name_orig": "Gesamtkunstwerk",
+      "definition": "各艺术门类统一于建筑",
+      "proposer_ids": [
+        "P001"
+      ],
+      "period": "1919–1925",
+      "source_ids": [
+        "S001",
+        "S017"
+      ]
+    },
+    {
+      "id": "C003",
+      "type": "concept",
+      "name_zh": "形式追随功能",
+      "name_orig": "Form Follows Function",
+      "definition": "功能决定形式；沙利文提出，包豪斯实践性转化",
+      "proposer_ids": [
+        "P007"
+      ],
+      "period": "1890s–1930s",
+      "source_ids": [
+        "S010",
+        "S027"
+      ]
+    },
+    {
+      "id": "C004",
+      "type": "concept",
+      "name_zh": "少即是多",
+      "name_orig": "Less is More",
+      "definition": "密尔斯的极简主义命题",
+      "proposer_ids": [
+        "P008"
+      ],
+      "period": "1928–1969",
+      "source_ids": [
+        "S011",
+        "S017"
+      ]
+    },
+    {
+      "id": "C005",
+      "type": "concept",
+      "name_zh": "新建筑",
+      "name_orig": "Neue Architektur",
+      "definition": "以钢铁玻璃混凝土和理性规划为基础的建筑",
+      "proposer_ids": [
+        "P001",
+        "P008"
+      ],
+      "period": "1920s–1930s",
+      "source_ids": [
+        "S003",
+        "S017"
+      ]
+    },
+    {
+      "id": "C006",
+      "type": "concept",
+      "name_zh": "国际主义风格",
+      "name_orig": "International Style",
+      "definition": "1932年MoMA命名；玻璃盒式理性建筑",
+      "proposer_ids": [
+        "P033",
+        "P034"
+      ],
+      "period": "1932–1970s",
+      "source_ids": [
+        "S027",
+        "S014"
+      ]
+    },
+    {
+      "id": "C007",
+      "type": "concept",
+      "name_zh": "新客观派",
+      "name_orig": "Neue Sachlichkeit",
+      "definition": "魏玛时期冷静写实的艺术与设计倾向",
+      "proposer_ids": [],
+      "period": "1920s",
+      "source_ids": [
+        "S017",
+        "S019"
+      ]
+    },
+    {
+      "id": "C008",
+      "type": "concept",
+      "name_zh": "构成主义",
+      "name_orig": "Constructivism",
+      "definition": "俄国先锋派；艺术服务于社会建设",
+      "proposer_ids": [],
+      "period": "1910s–1930s",
+      "source_ids": [
+        "S017",
+        "S028"
+      ]
+    },
+    {
+      "id": "C009",
+      "type": "concept",
+      "name_zh": "风格派",
+      "name_orig": "De Stijl",
+      "definition": "荷兰；几何抽象与基本色",
+      "proposer_ids": [],
+      "period": "1917–1931",
+      "source_ids": [
+        "S017",
+        "S028"
+      ]
+    },
+    {
+      "id": "C010",
+      "type": "concept",
+      "name_zh": "表现主义",
+      "name_orig": "Expressionism",
+      "definition": "强调主观情感；包豪斯早期倾向",
+      "proposer_ids": [],
+      "period": "1900s–1920s",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "C011",
+      "type": "concept",
+      "name_zh": "包豪斯宣言",
+      "name_orig": "Bauhaus Manifesto",
+      "definition": "1919年格罗皮乌斯起草的创校纲领",
+      "proposer_ids": [
+        "P001"
+      ],
+      "period": "1919",
+      "source_ids": [
+        "S001"
+      ]
+    },
+    {
+      "id": "C012",
+      "type": "concept",
+      "name_zh": "基础课程",
+      "name_orig": "Vorkurs",
+      "definition": "伊顿创立、阿尔伯斯与莫霍利发展的半年制预科",
+      "proposer_ids": [
+        "P028",
+        "P005",
+        "P002"
+      ],
+      "period": "1919–1933",
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "C013",
+      "type": "concept",
+      "name_zh": "工坊制度",
+      "name_orig": "Workshop System",
+      "definition": "教学与生产结合的工坊制",
+      "proposer_ids": [
+        "P001"
+      ],
+      "period": "1919–1933",
+      "source_ids": [
+        "S002",
+        "S017"
+      ]
+    },
+    {
+      "id": "C014",
+      "type": "concept",
+      "name_zh": "双轨教育",
+      "name_orig": "Dual-track Education",
+      "definition": "师傅与形式大师共同授课",
+      "proposer_ids": [
+        "P001"
+      ],
+      "period": "1919–1933",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "C015",
+      "type": "concept",
+      "name_zh": "功能主义",
+      "name_orig": "Functionalism",
+      "definition": "以功能与效率为设计准绳",
+      "proposer_ids": [
+        "P007"
+      ],
+      "period": "1920s–1930s",
+      "source_ids": [
+        "S010",
+        "S017"
+      ]
+    },
+    {
+      "id": "C016",
+      "type": "concept",
+      "name_zh": "标准化",
+      "name_orig": "Standardization",
+      "definition": "为批量生产而进行的形制统一",
+      "proposer_ids": [
+        "P007",
+        "P020"
+      ],
+      "period": "1920s–1960s",
+      "source_ids": [
+        "S010",
+        "S030"
+      ]
+    },
+    {
+      "id": "C017",
+      "type": "concept",
+      "name_zh": "机器美学",
+      "name_orig": "Machine Aesthetic",
+      "definition": "承认机器生产为设计前提",
+      "proposer_ids": [
+        "P002"
+      ],
+      "period": "1920s–1930s",
+      "source_ids": [
+        "S005",
+        "S028"
+      ]
+    },
+    {
+      "id": "C018",
+      "type": "concept",
+      "name_zh": "空间构成",
+      "name_orig": "Space Composition",
+      "definition": "以基本几何元素组织空间",
+      "proposer_ids": [
+        "P002",
+        "P003"
+      ],
+      "period": "1920s",
+      "source_ids": [
+        "S005",
+        "S007"
+      ]
+    },
+    {
+      "id": "C019",
+      "type": "concept",
+      "name_zh": "色彩相互作用",
+      "name_orig": "Interaction of Color",
+      "definition": "色彩相对性与同时对比",
+      "proposer_ids": [
+        "P005"
+      ],
+      "period": "1920s–1963",
+      "source_ids": [
+        "S009",
+        "S017"
+      ]
+    },
+    {
+      "id": "C020",
+      "type": "concept",
+      "name_zh": "点线面",
+      "name_orig": "Point and Line to Plane",
+      "definition": "康定斯基的形式分析基础",
+      "proposer_ids": [
+        "P003"
+      ],
+      "period": "1926",
+      "source_ids": [
+        "S007"
+      ]
+    },
+    {
+      "id": "C021",
+      "type": "concept",
+      "name_zh": "造型元素",
+      "name_orig": "Elementarform",
+      "definition": "克利的造型元素与动态分析",
+      "proposer_ids": [
+        "P004"
+      ],
+      "period": "1925",
+      "source_ids": [
+        "S008"
+      ]
+    },
+    {
+      "id": "C022",
+      "type": "concept",
+      "name_zh": "设计的道德",
+      "name_orig": "Morality of Objects",
+      "definition": "乌尔姆对设计伦理的系统强调",
+      "proposer_ids": [
+        "P021",
+        "P022"
+      ],
+      "period": "1950s–1960s",
+      "source_ids": [
+        "S032"
+      ]
+    },
+    {
+      "id": "C023",
+      "type": "concept",
+      "name_zh": "系统思维",
+      "name_orig": "Systems Thinking",
+      "definition": "乌尔姆将设计视为系统过程",
+      "proposer_ids": [
+        "P021"
+      ],
+      "period": "1950s–1960s",
+      "source_ids": [
+        "S032",
+        "S031"
+      ]
+    },
+    {
+      "id": "C024",
+      "type": "concept",
+      "name_zh": "跨学科设计",
+      "name_orig": "Interdisciplinary Design",
+      "definition": "打破专业边界的整合设计",
+      "proposer_ids": [
+        "P001",
+        "P020"
+      ],
+      "period": "1919–1968",
+      "source_ids": [
+        "S001",
+        "S030"
+      ]
+    },
+    {
+      "id": "C025",
+      "type": "concept",
+      "name_zh": "民主设计",
+      "name_orig": "Democratic Design",
+      "definition": "为大众而非精英的设计理想",
+      "proposer_ids": [
+        "P007",
+        "P001"
+      ],
+      "period": "1920s–",
+      "source_ids": [
+        "S010",
+        "S001"
+      ]
+    },
+    {
+      "id": "C026",
+      "type": "concept",
+      "name_zh": "有机建筑",
+      "name_orig": "Organic Architecture",
+      "definition": "赖特的自然主义建筑观（对照概念）",
+      "proposer_ids": [
+        "P035"
+      ],
+      "period": "1900s–1959",
+      "source_ids": [
+        "S027",
+        "S028"
+      ]
+    },
+    {
+      "id": "C027",
+      "type": "concept",
+      "name_zh": "机械复制时代的艺术",
+      "name_orig": "Art in the Age of Mechanical Reproduction",
+      "definition": "本雅明的技术复制理论（关联概念）",
+      "proposer_ids": [],
+      "period": "1936",
+      "source_ids": [
+        "S028"
+      ]
+    },
+    {
+      "id": "C028",
+      "type": "concept",
+      "name_zh": "反设计",
+      "name_orig": "Anti-Design",
+      "definition": "1960s–70s对国际主义的批判",
+      "proposer_ids": [],
+      "period": "1960s–1970s",
+      "source_ids": [
+        "S026"
+      ]
+    },
+    {
+      "id": "D001",
+      "type": "document",
+      "name_zh": "包豪斯宣言",
+      "name_orig": "Manifest des Staatlichen Bauhauses",
+      "author_ids": [
+        "P001"
+      ],
+      "year": 1919,
+      "doc_type": "宣言",
+      "source_ids": [
+        "S001"
+      ]
+    },
+    {
+      "id": "D002",
+      "type": "document",
+      "name_zh": "国立包豪斯的理念与建构",
+      "name_orig": "Idee und Aufbau des Staatlichen Bauhauses",
+      "author_ids": [
+        "P001"
+      ],
+      "year": 1923,
+      "doc_type": "理论文章",
+      "source_ids": [
+        "S002"
+      ]
+    },
+    {
+      "id": "D003",
+      "type": "document",
+      "name_zh": "新建筑与包豪斯",
+      "name_orig": "The New Architecture and the Bauhaus",
+      "author_ids": [
+        "P001"
+      ],
+      "year": 1935,
+      "doc_type": "著作",
+      "source_ids": [
+        "S003"
+      ]
+    },
+    {
+      "id": "D004",
+      "type": "document",
+      "name_zh": "总体建筑的范围",
+      "name_orig": "Scope of Total Architecture",
+      "author_ids": [
+        "P001"
+      ],
+      "year": 1955,
+      "doc_type": "著作",
+      "source_ids": [
+        "S004"
+      ]
+    },
+    {
+      "id": "D005",
+      "type": "document",
+      "name_zh": "从材料到建筑",
+      "name_orig": "Von Material zu Architektur",
+      "author_ids": [
+        "P002"
+      ],
+      "year": 1925,
+      "doc_type": "著作",
+      "source_ids": [
+        "S005"
+      ]
+    },
+    {
+      "id": "D006",
+      "type": "document",
+      "name_zh": "运动中的视觉",
+      "name_orig": "Vision in Motion",
+      "author_ids": [
+        "P002"
+      ],
+      "year": 1947,
+      "doc_type": "著作",
+      "source_ids": [
+        "S006"
+      ]
+    },
+    {
+      "id": "D007",
+      "type": "document",
+      "name_zh": "点、线、面",
+      "name_orig": "Punkt und Linie zu Fläche",
+      "author_ids": [
+        "P003"
+      ],
+      "year": 1926,
+      "doc_type": "著作",
+      "source_ids": [
+        "S007"
+      ]
+    },
+    {
+      "id": "D008",
+      "type": "document",
+      "name_zh": "教学速写本",
+      "name_orig": "Pädagogisches Skizzenbuch",
+      "author_ids": [
+        "P004"
+      ],
+      "year": 1925,
+      "doc_type": "著作",
+      "source_ids": [
+        "S008"
+      ]
+    },
+    {
+      "id": "D009",
+      "type": "document",
+      "name_zh": "色彩相互作用",
+      "name_orig": "Interaction of Color",
+      "author_ids": [
+        "P005"
+      ],
+      "year": 1963,
+      "doc_type": "著作",
+      "source_ids": [
+        "S009"
+      ]
+    },
+    {
+      "id": "D010",
+      "type": "document",
+      "name_zh": "建筑与设计",
+      "name_orig": "Bauen und Gestalten",
+      "author_ids": [
+        "P007"
+      ],
+      "year": 1928,
+      "doc_type": "文章",
+      "source_ids": [
+        "S010"
+      ]
+    },
+    {
+      "id": "D011",
+      "type": "document",
+      "name_zh": "建筑",
+      "name_orig": "Bauen",
+      "author_ids": [
+        "P008"
+      ],
+      "year": 1928,
+      "doc_type": "文章",
+      "source_ids": [
+        "S011"
+      ]
+    },
+    {
+      "id": "D012",
+      "type": "document",
+      "name_zh": "包豪斯期刊",
+      "name_orig": "Bauhaus: Zeitschrift für Bau und Gestaltung",
+      "author_ids": [],
+      "year": 1926,
+      "doc_type": "期刊",
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "id": "D013",
+      "type": "document",
+      "name_zh": "现代设计的先驱",
+      "name_orig": "Pioneers of Modern Design",
+      "author_ids": [
+        "P026"
+      ],
+      "year": 1936,
+      "doc_type": "著作",
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "D014",
+      "type": "document",
+      "name_zh": "机械化 Takes Command",
+      "name_orig": "Mechanization Takes Command",
+      "author_ids": [
+        "P027"
+      ],
+      "year": 1948,
+      "doc_type": "著作",
+      "source_ids": [
+        "S028"
+      ]
+    },
+    {
+      "id": "D015",
+      "type": "document",
+      "name_zh": "包豪斯：1919–1933",
+      "name_orig": "Das Bauhaus: 1919–1933",
+      "author_ids": [
+        "P027"
+      ],
+      "year": 1969,
+      "doc_type": "著作",
+      "source_ids": [
+        "S021"
+      ]
+    },
+    {
+      "id": "D016",
+      "type": "document",
+      "name_zh": "世界现代设计史",
+      "name_orig": null,
+      "author_ids": [
+        "P023x"
+      ],
+      "year": 2002,
+      "doc_type": "著作",
+      "source_ids": [
+        "S023"
+      ]
+    },
+    {
+      "id": "D017",
+      "type": "document",
+      "name_zh": "包豪斯理念与包豪斯政治",
+      "name_orig": "The Bauhaus Idea and Bauhaus Politics",
+      "author_ids": [],
+      "year": 2013,
+      "doc_type": "著作",
+      "source_ids": [
+        "S019"
+      ]
+    },
+    {
+      "id": "D018",
+      "type": "document",
+      "name_zh": "乌尔姆设计：物的道德",
+      "name_orig": "Ulm Design: The Morality of Objects",
+      "author_ids": [],
+      "year": 2002,
+      "doc_type": "著作",
+      "source_ids": [
+        "S032"
+      ]
+    },
+    {
+      "id": "M001",
+      "type": "movement",
+      "name_zh": "包豪斯",
+      "name_orig": "Bauhaus",
+      "period": "1919–1933",
+      "founder_ids": [
+        "P001"
+      ],
+      "location": "魏玛/德绍/柏林",
+      "source_ids": [
+        "S001",
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "M002",
+      "type": "movement",
+      "name_zh": "德意志制造联盟",
+      "name_orig": "Deutscher Werkbund",
+      "period": "1907–1934",
+      "founder_ids": [],
+      "location": "慕尼黑",
+      "source_ids": [
+        "S027",
+        "S017"
+      ]
+    },
+    {
+      "id": "M003",
+      "type": "movement",
+      "name_zh": "乌尔姆设计学院",
+      "name_orig": "Hochschule für Gestaltung Ulm",
+      "period": "1953–1968",
+      "founder_ids": [
+        "P020"
+      ],
+      "location": "乌尔姆",
+      "source_ids": [
+        "S030",
+        "S031"
+      ]
+    },
+    {
+      "id": "M004",
+      "type": "movement",
+      "name_zh": "黑山学院",
+      "name_orig": "Black Mountain College",
+      "period": "1933–1957",
+      "founder_ids": [],
+      "location": "美国北卡",
+      "source_ids": [
+        "S006",
+        "S009"
+      ]
+    },
+    {
+      "id": "M005",
+      "type": "movement",
+      "name_zh": "哈佛设计研究生院",
+      "name_orig": "Harvard Graduate School of Design",
+      "period": "1937–至今",
+      "founder_ids": [
+        "P001"
+      ],
+      "location": "美国剑桥",
+      "source_ids": [
+        "S003"
+      ]
+    },
+    {
+      "id": "M006",
+      "type": "movement",
+      "name_zh": "伊利诺伊理工学院设计学院",
+      "name_orig": "IIT Institute of Design",
+      "period": "1940–至今",
+      "founder_ids": [],
+      "location": "美国芝加哥",
+      "source_ids": [
+        "S030"
+      ]
+    },
+    {
+      "id": "M007",
+      "type": "movement",
+      "name_zh": "风格派",
+      "name_orig": "De Stijl",
+      "period": "1917–1931",
+      "founder_ids": [],
+      "location": "荷兰",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "M008",
+      "type": "movement",
+      "name_zh": "构成主义",
+      "name_orig": "Constructivism",
+      "period": "1915–1932",
+      "founder_ids": [],
+      "location": "苏俄",
+      "source_ids": [
+        "S017",
+        "S028"
+      ]
+    },
+    {
+      "id": "M009",
+      "type": "movement",
+      "name_zh": "表现主义",
+      "name_orig": "Expressionism",
+      "period": "1905–1925",
+      "founder_ids": [],
+      "location": "德国",
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "M010",
+      "type": "movement",
+      "name_zh": "新客观派",
+      "name_orig": "Neue Sachlichkeit",
+      "period": "1923–1933",
+      "founder_ids": [],
+      "location": "德国",
+      "source_ids": [
+        "S019"
+      ]
+    },
+    {
+      "id": "M011",
+      "type": "movement",
+      "name_zh": "国际主义风格",
+      "name_orig": "International Style",
+      "period": "1932–1970",
+      "founder_ids": [
+        "P033"
+      ],
+      "location": "美国/欧洲",
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "M012",
+      "type": "movement",
+      "name_zh": "新艺术运动",
+      "name_orig": "Art Nouveau / Jugendstil",
+      "period": "1890–1910",
+      "founder_ids": [],
+      "location": "欧洲",
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "M013",
+      "type": "movement",
+      "name_zh": "工艺美术运动",
+      "name_orig": "Arts and Crafts Movement",
+      "period": "1880–1920",
+      "founder_ids": [],
+      "location": "英国",
+      "source_ids": [
+        "S027"
+      ]
+    },
+    {
+      "id": "M014",
+      "type": "movement",
+      "name_zh": "呼捷玛斯",
+      "name_orig": "Vkhutemas",
+      "period": "1920–1930",
+      "founder_ids": [],
+      "location": "莫斯科",
+      "source_ids": [
+        "S028"
+      ]
+    },
+    {
+      "id": "M015",
+      "type": "movement",
+      "name_zh": "包豪斯档案馆",
+      "name_orig": "Bauhaus-Archiv",
+      "period": "1963–至今",
+      "founder_ids": [],
+      "location": "柏林",
+      "source_ids": [
+        "S013"
+      ]
+    },
+    {
+      "id": "M016",
+      "type": "movement",
+      "name_zh": "纽约现代艺术博物馆",
+      "name_orig": "The Museum of Modern Art",
+      "period": "1929–至今",
+      "founder_ids": [],
+      "location": "纽约",
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "M017",
+      "type": "movement",
+      "name_zh": "包豪斯德绍基金会",
+      "name_orig": "Bauhaus Dessau Foundation",
+      "period": "1994–至今",
+      "founder_ids": [],
+      "location": "德绍",
+      "source_ids": [
+        "S013"
+      ]
+    },
+    {
+      "id": "M018",
+      "type": "movement",
+      "name_zh": "古根海姆博物馆",
+      "name_orig": "Solomon R. Guggenheim Museum",
+      "period": "1937–至今",
+      "founder_ids": [],
+      "location": "纽约",
+      "source_ids": [
+        "S014"
+      ]
+    },
+    {
+      "id": "V001",
+      "type": "event",
+      "name_zh": "包豪斯在魏玛成立",
+      "name_orig": "包豪斯在魏玛成立",
+      "date": "1919",
+      "location": "魏玛",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S001",
+        "S021"
+      ]
+    },
+    {
+      "id": "V002",
+      "type": "event",
+      "name_zh": "第一次包豪斯展览",
+      "name_orig": "第一次包豪斯展览",
+      "date": "1923",
+      "location": "魏玛",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "V003",
+      "type": "event",
+      "name_zh": "包豪斯迁往德绍",
+      "name_orig": "包豪斯迁往德绍",
+      "date": "1925",
+      "location": "德绍",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S017",
+        "S021"
+      ]
+    },
+    {
+      "id": "V004",
+      "type": "event",
+      "name_zh": "德绍校舍落成典礼",
+      "name_orig": "德绍校舍落成典礼",
+      "date": "1926",
+      "location": "德绍",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S017"
+      ]
+    },
+    {
+      "id": "V005",
+      "type": "event",
+      "name_zh": "汉内斯·迈耶出任校长",
+      "name_orig": "汉内斯·迈耶出任校长",
+      "date": "1928",
+      "location": "德绍",
+      "participant_ids": [
+        "P007"
+      ],
+      "source_ids": [
+        "S019",
+        "S021"
+      ]
+    },
+    {
+      "id": "V006",
+      "type": "event",
+      "name_zh": "密斯·凡·德·罗出任校长",
+      "name_orig": "密斯·凡·德·罗出任校长",
+      "date": "1930",
+      "location": "德绍",
+      "participant_ids": [
+        "P008"
+      ],
+      "source_ids": [
+        "S019",
+        "S021"
+      ]
+    },
+    {
+      "id": "V007",
+      "type": "event",
+      "name_zh": "纳粹关闭包豪斯",
+      "name_orig": "纳粹关闭包豪斯",
+      "date": "1933",
+      "location": "柏林",
+      "participant_ids": [
+        "P008"
+      ],
+      "source_ids": [
+        "S019",
+        "S021"
+      ]
+    },
+    {
+      "id": "V008",
+      "type": "event",
+      "name_zh": "格罗皮乌斯流亡英国",
+      "name_orig": "格罗皮乌斯流亡英国",
+      "date": "1934",
+      "location": "伦敦",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S003"
+      ]
+    },
+    {
+      "id": "V009",
+      "type": "event",
+      "name_zh": "格罗皮乌斯赴哈佛任教",
+      "name_orig": "格罗皮乌斯赴哈佛任教",
+      "date": "1937",
+      "location": "剑桥",
+      "participant_ids": [
+        "P001"
+      ],
+      "source_ids": [
+        "S003"
+      ]
+    },
+    {
+      "id": "V010",
+      "type": "event",
+      "name_zh": "莫霍利-纳吉在芝加哥创办新包豪斯",
+      "name_orig": "莫霍利-纳吉在芝加哥创办新包豪斯",
+      "date": "1937",
+      "location": "芝加哥",
+      "participant_ids": [
+        "P002"
+      ],
+      "source_ids": [
+        "S006"
+      ]
+    },
+    {
+      "id": "V011",
+      "type": "event",
+      "name_zh": "包豪斯 personnel 大规模移居美国",
+      "name_orig": "包豪斯 personnel 大规模移居美国",
+      "date": "1933",
+      "location": "美国",
+      "participant_ids": [],
+      "source_ids": [
+        "S003",
+        "S006"
+      ]
+    },
+    {
+      "id": "V012",
+      "type": "event",
+      "name_zh": "乌尔姆设计学院成立",
+      "name_orig": "乌尔姆设计学院成立",
+      "date": "1953",
+      "location": "乌尔姆",
+      "participant_ids": [
+        "P023"
+      ],
+      "source_ids": [
+        "S030",
+        "S036"
+      ]
+    },
+    {
+      "id": "V013",
+      "type": "event",
+      "name_zh": "马克斯·比尔卸任乌尔姆校长",
+      "name_orig": "马克斯·比尔卸任乌尔姆校长",
+      "date": "1956",
+      "location": "乌尔姆",
+      "participant_ids": [
+        "P020"
+      ],
+      "source_ids": [
+        "S030"
+      ]
+    },
+    {
+      "id": "V014",
+      "type": "event",
+      "name_zh": "乌尔姆设计学院关闭",
+      "name_orig": "乌尔姆设计学院关闭",
+      "date": "1968",
+      "location": "乌尔姆",
+      "participant_ids": [],
+      "source_ids": [
+        "S030",
+        "S031"
+      ]
+    }
+  ],
+  "count": 154
+}

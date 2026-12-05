@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>包豪斯设计思想知识图谱 | Bauhaus Knowledge Graph</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  :root {
+    --bg: #f8f9fa; --panel: #ffffff; --text: #212529; --muted: #6c757d;
+    --border: #dee2e6; --accent: #d6336c;
+    --c-person: #4c78a8; --c-artifact: #f58518; --c-concept: #54a24b;
+    --c-document: #b279a2; --c-movement: #e45756; --c-event: #72b7b2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+  header { background: #1a1d20; color: white; padding: 16px 24px; }
+  header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  header p { margin: 4px 0 0; font-size: 13px; color: #adb5bd; }
+  .layout { display: flex; height: calc(100vh - 74px); }
+  .sidebar { width: 280px; background: var(--panel); border-right: 1px solid var(--border); overflow-y: auto; padding: 16px; flex-shrink: 0; }
+  .sidebar h3 { font-size: 14px; margin: 0 0 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+  .filter-group { margin-bottom: 16px; }
+  .filter-group label { display: flex; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 6px; cursor: pointer; }
+  .filter-group input[type="checkbox"] { accent-color: var(--accent); }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .stats { background: #f1f3f5; border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.8; margin-bottom: 16px; }
+  .stats strong { color: var(--accent); }
+  .search-box { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; margin-bottom: 12px; }
+  #graph { flex: 1; position: relative; }
+  svg { width: 100%; height: 100%; display: block; }
+  .node { cursor: pointer; stroke: #fff; stroke-width: 1.5px; }
+  .node:hover { stroke: #000; stroke-width: 2.5px; }
+  .link { stroke: #adb5bd; stroke-opacity: 0.5; stroke-width: 1px; }
+  .link.dashed { stroke-dasharray: 4,3; }
+  .label { font-size: 10px; fill: #343a40; pointer-events: none; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 2.5px; stroke-linejoin: round; }
+  .tooltip { position: absolute; background: rgba(20,22,25,0.94); color: white; padding: 10px 12px; border-radius: 6px; font-size: 12px; pointer-events: none; opacity: 0; transition: opacity 0.15s; max-width: 280px; line-height: 1.6; z-index: 10; }
+  .tooltip b { color: #ffd43b; }
+  .controls { position: absolute; bottom: 16px; right: 16px; display: flex; gap: 8px; }
+  .controls button { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+  .controls button:hover { background: #e9ecef; }
+  .relation-legend { font-size: 11px; line-height: 1.9; color: var(--muted); }
+  .relation-legend span { display: inline-block; width: 18px; height: 2px; background: #adb5bd; vertical-align: middle; margin-right: 6px; }
+  .relation-legend span.dashed { background: repeating-linear-gradient(90deg,#adb5bd 0,#adb5bd 4px,transparent 4px,transparent 7px); }
+</style>
+</head>
+<body>
+<header>
+  <h1>包豪斯设计思想与现代主义设计教育传播知识图谱</h1>
+  <p>知识元 154 条 · 知识关系 178 条 · 来源 36 种 — 拖拽节点 / 滚轮缩放 / 点击查看详情</p>
+</header>
+<div class="layout">
+  <div class="sidebar">
+    <div class="stats" id="stats"></div>
+    <h3>检索</h3>
+    <input type="text" class="search-box" id="search" placeholder="搜索人物/概念/作品…">
+    <h3>实体类型筛选</h3>
+    <div class="filter-group" id="typeFilters"></div>
+    <h3>关系图例</h3>
+    <div class="relation-legend" id="relLegend"></div>
+  </div>
+  <div id="graph">
+    <svg id="svg"></svg>
+    <div class="tooltip" id="tooltip"></div>
+    <div class="controls">
+      <button onclick="resetZoom()">重置视图</button>
+      <button onclick="toggleLabels()">切换标签</button>
+    </div>
+  </div>
+</div>
+<script>
+const COLORS = {person:'#4c78a8',artifact:'#f58518',concept:'#54a24b',document:'#b279a2',movement:'#e45756',event:'#72b7b2'};
+const TYPE_LABEL = {person:'人物',artifact:'作品/器物',concept:'概念',document:'文献',movement:'流派/制度',event:'事件'};
+
+fetch('../data/entities.json').then(r=>r.json()).then(d=>{
+  fetch('../data/relations.json').then(r=>r.json()).then(rd=>{
+    init(d.entities, rd.relations);
+  });
+});
+
+function init(entities, relations) {
+  const nodeById = new Map(entities.map(e=>[e.id,e]));
+  const activeTypes = new Set(Object.keys(COLORS));
+  let showLabels = true;
+
+  // 度中心性
+  const degree = new Map(entities.map(e=>[e.id,0]));
+  relations.forEach(r=>{ degree.set(r.subject,(degree.get(r.subject)||0)+1); degree.set(r.object,(degree.get(r.object)||0)+1); });
+
+  const nodes = entities.map(e=>({...e, degree:degree.get(e.id)||0}));
+  const links = relations.map(r=>({...r}));
+
+  document.getElementById('stats').innerHTML = `<strong>${nodes.length}</strong> 知识元<br><strong>${links.length}</strong> 知识关系<br><strong>36</strong> 文献来源<br>最高中心性：${nodes.slice().sort((a,b)=>b.degree-a.degree).slice(0,3).map(n=>n.name_zh).join('、')}`;
+
+  const tf = document.getElementById('typeFilters');
+  Object.keys(COLORS).forEach(t=>{
+    const l = document.createElement('label');
+    l.innerHTML = `<input type="checkbox" checked data-type="${t}"><span class="legend-dot" style="background:${COLORS[t]}"></span>${TYPE_LABEL[t]} (${entities.filter(e=>e.type===t).length})`;
+    tf.appendChild(l);
+    l.querySelector('input').addEventListener('change', ev=>{
+      ev.target.checked ? activeTypes.add(t) : activeTypes.delete(t);
+      update();
+    });
+  });
+  const rels = [...new Set(relations.map(r=>r.relation))];
+  document.getElementById('relLegend').innerHTML = rels.map((r,i)=>`<div><span class="${i%2?'dashed':''}"></span>${r}</div>`).join('');
+
+  const width = document.getElementById('graph').clientWidth;
+  const height = document.getElementById('graph').clientHeight;
+  const svg = d3.select('#svg').attr('viewBox',`0 0 ${width} ${height}`);
+  const g = svg.append('g');
+  const zoom = d3.zoom().scaleExtent([0.3,5]).on('zoom', e=>g.attr('transform',e.transform));
+  svg.call(zoom);
+  const sim = d3.forceSimulation(nodes)
+    .force('link', d3.forceLink(links).id(d=>d.id).distance(d=>d.relation==='师承/影响'?70:90).strength(0.35))
+    .force('charge', d3.forceManyBody().strength(-180))
+    .force('center', d3.forceCenter(width/2, height/2))
+    .force('collide', d3.forceCollide().radius(d=>6+Math.sqrt(d.degree)*2));
+
+  let linkSel, nodeSel, labelSel;
+  function update() {
+    const visNodes = nodes.filter(n=>activeTypes.has(n.type));
+    const visIds = new Set(visNodes.map(n=>n.id));
+    const visLinks = links.filter(l=>visIds.has(l.subject)&&visIds.has(l.object));
+    linkSel = g.selectAll('.link').data(visLinks,d=>d.id).join('line')
+      .attr('class',d=>'link'+(d.relation==='批评/回应'?' dashed':''))
+      .attr('stroke-width',d=>Math.min(2,0.5+d.confidence*1.5));
+    nodeSel = g.selectAll('.node').data(visNodes,d=>d.id).join('circle')
+      .attr('class','node').attr('r',d=>5+Math.sqrt(d.degree)*2)
+      .attr('fill',d=>COLORS[d.type])
+      .on('mouseover',showTip).on('mouseout',hideTip)
+      .call(d3.drag().on('start',dragstart).on('drag',dragged).on('end',dragend));
+    labelSel = g.selectAll('.label').data(visNodes,d=>d.id).join('text')
+      .attr('class','label').text(d=>d.name_zh)
+      .style('display',showLabels?'block':'none');
+    sim.nodes(visNodes);
+    sim.force('link').links(visLinks);
+    sim.alpha(0.6).restart();
+  }
+  sim.on('tick',()=>{
+    linkSel?.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+    nodeSel?.attr('cx',d=>d.x).attr('cy',d=>d.y);
+    labelSel?.attr('x',d=>d.x).attr('y',d=>d.y-8-Math.sqrt(d.degree));
+  });
+  function dragstart(ev,d){ if(!ev.active) sim.alphaTarget(0.3).restart(); d.fx=d.x; d.fy=d.y; }
+  function dragged(ev,d){ d.fx=ev.x; d.fy=ev.y; }
+  function dragend(ev,d){ if(!ev.active) sim.alphaTarget(0); d.fx=null; d.fy=null; }
+  function showTip(ev,d){
+    const tip=document.getElementById('tooltip');
+    const desc = d.definition||d.roles?.join('、')||d.medium||d.doc_type||d.period||'';
+    tip.innerHTML=`<b>${d.name_zh}</b><br>${d.name_orig||''}<br><span style="color:#ced4da">${TYPE_LABEL[d.type]} · 关联 ${d.degree} 条</span><br>${desc}`;
+    tip.style.opacity=1;
+    const rect=document.getElementById('graph').getBoundingClientRect();
+    tip.style.left=(ev.clientX-rect.left+12)+'px';
+    tip.style.top=(ev.clientY-rect.top+12)+'px';
+  }
+  function hideTip(){ document.getElementById('tooltip').style.opacity=0; }
+  window.resetZoom=()=>svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity);
+  window.toggleLabels=()=>{ showLabels=!showLabels; labelSel?.style('display',showLabels?'block':'none'); };
+  document.getElementById('search').addEventListener('input',ev=>{
+    const q=ev.target.value.trim();
+    if(!q){ nodeSel?.attr('opacity',1); labelSel?.attr('opacity',1); return; }
+    nodeSel?.attr('opacity',d=>(d.name_zh.includes(q)||(d.name_orig||'').toLowerCase().includes(q.toLowerCase()))?1:0.12);
+    labelSel?.attr('opacity',d=>(d.name_zh.includes(q)||(d.name_orig||'').toLowerCase().includes(q.toLowerCase()))?1:0.12);
+  });
+  update();
+}
+</script>
+</body>
+</html>
