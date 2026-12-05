@@ -1,0 +1,68 @@
+{
+  "knowledge_base": "设计史论双专题知识库",
+  "schema_version": "1.1",
+  "last_updated": "2026-12-05",
+  "topics": [
+    {
+      "id": "T1",
+      "name_zh": "包豪斯设计思想与现代主义设计教育传播",
+      "name_en": "Bauhaus Design Thought and the Transmission of Modernist Design Education",
+      "period": "1919–1968",
+      "id_prefix": "P/A/C/D/M/V/S/R",
+      "files": ["data/entities.json", "data/relations.json", "data/sources.json"],
+      "counts": {"entities": 154, "relations": 178, "sources": 36}
+    },
+    {
+      "id": "T2",
+      "name_zh": "世界现代设计史流派并行脉络",
+      "name_en": "Parallel Currents in World Modern Design History",
+      "period": "1890–1981",
+      "id_prefix": "WP/WA/WC/WD/WM/WV/WS/WR",
+      "files": ["data/topics/world-modern/entities.json", "data/topics/world-modern/relations.json", "data/topics/world-modern/sources.json"],
+      "counts": {"entities": 162, "relations": 181, "sources": 35}
+    }
+  ],
+  "aggregate": {
+    "entities": 316,
+    "relations": 359,
+    "cross_topic_relations": 12,
+    "sources": 71,
+    "entity_types": {
+      "person": 90,
+      "artifact": 69,
+      "concept": 54,
+      "document": 36,
+      "movement": 38,
+      "event": 29
+    },
+    "relation_types": {
+      "师承/影响": 48,
+      "提出/阐释": 40,
+      "创作/设计": 69,
+      "著录/引证": 50,
+      "演变/转化": 36,
+      "批评/回应": 16,
+      "任教/任职": 37,
+      "成员/参与": 38,
+      "传播/转移": 25
+    }
+  },
+  "cross_topic_relation_ids": ["WR170", "WR171", "WR172", "WR173", "WR174", "WR175", "WR176", "WR177", "WR178", "WR179", "WR180", "WR181"],
+  "visualizations": {
+    "interactive": "viz/index.html",
+    "subgraphs": [
+      "screenshots/fig1_mentorship.svg",
+      "screenshots/fig2_concept_evolution.svg",
+      "screenshots/fig3_institutional_transfer.svg",
+      "screenshots/fig4_parallel_movements.svg",
+      "screenshots/fig5_evolution_chain.svg",
+      "screenshots/fig6_cross_topic.svg"
+    ]
+  },
+  "generation_scripts": [
+    "scripts/generate_data.py",
+    "scripts/generate_svg.py",
+    "scripts/generate_world_data.py",
+    "scripts/generate_world_svg.py"
+  ]
+}
