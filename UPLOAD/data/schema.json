@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.1",
+  "domain": "设计史论双专题知识库（专题一：包豪斯设计思想与现代主义设计教育传播 1919–1968；专题二：世界现代设计史流派并行脉络 1890–1981）",
+  "topics": [
+    {
+      "id": "T1",
+      "name": "包豪斯设计思想与现代主义设计教育传播",
+      "period": "1919–1968",
+      "data_files": {"entities": "data/entities.json", "relations": "data/relations.json", "sources": "data/sources.json"},
+      "id_prefix": "P/A/C/D/M/V/S/R",
+      "counts": {"entities": 154, "relations": 178, "sources": 36}
+    },
+    {
+      "id": "T2",
+      "name": "世界现代设计史流派并行脉络",
+      "period": "1890–1981",
+      "data_files": {"entities": "data/topics/world-modern/entities.json", "relations": "data/topics/world-modern/relations.json", "sources": "data/topics/world-modern/sources.json"},
+      "id_prefix": "WP/WA/WC/WD/WM/WV/WS/WR",
+      "counts": {"entities": 162, "relations": 181, "sources": 35},
+      "note": "WS032 已按去噪规则剔除（非设计史论核心范畴）"
+    }
+  ],
+  "cross_topic": {
+    "definition": "跨专题关系是两专题实体之间的边，复用下面9类关系类型，并以 cross_topic=true 标记，不新增关系类型以确保分类体系自洽。",
+    "count": 12,
+    "data_field": "cross_topic",
+    "target_example": ["M001 包豪斯", "M002 德意志制造联盟", "M008 构成主义", "C009 风格派", "C028 反设计", "P036 勒·柯布西耶"]
+  },
+  "knowledge_unit": {
+    "definition": "知识元是设计史论中不可再分的最小语义单元，对应一个明确实体或可独立引证的命题。",
+    "granularity": {
+      "人物": "一位可考的设计师、艺术家、教育家或理论家，含生卒年、国籍、角色",
+      "作品/器物": "一件可著录的设计作品、建筑、产品、图形或工艺器物，含年代、作者、馆藏",
+      "概念": "一个可追溯的设计思想、术语或理论命题，含首次提出者与上下文",
+      "文献": "一部可著录的著作、宣言、期刊、手稿或档案，含作者、出版年、版本",
+      "流派/制度": "一个可辨识的设计运动、学派、机构或教育制度，含起讫时间与代表人物",
+      "事件": "一次可考的设计史事件，含时间、地点、参与者与因果"
+    },
+    "selection_rule": "知识元须满足以下至少一项：(1)在≥2个独立来源中被记载；(2)为关键一手文献直接载明；(3)为可考实物/馆藏著录。仅出现于单一网络来源且无学术出处的条目不纳入。"
+  },
+  "entity_types": {
+    "person": {"label": "人物", "required_fields": ["id", "name_zh", "name_orig", "type", "birth", "death", "nationality", "roles", "source_ids"]},
+    "artifact": {"label": "作品/器物", "required_fields": ["id", "name_zh", "name_orig", "type", "year", "creator_ids", "medium", "collection", "source_ids"]},
+    "concept": {"label": "概念", "required_fields": ["id", "name_zh", "name_orig", "type", "definition", "proposer_ids", "period", "source_ids"]},
+    "document": {"label": "文献", "required_fields": ["id", "name_zh", "name_orig", "type", "author_ids", "year", "doc_type", "source_ids"]},
+    "movement": {"label": "流派/制度", "required_fields": ["id", "name_zh", "name_orig", "type", "period", "founder_ids", "location", "source_ids"]},
+    "event": {"label": "事件", "required_fields": ["id", "name_zh", "name_orig", "type", "date", "location", "participant_ids", "source_ids"]}
+  },
+  "relation_types": {
+    "师承/影响": {"label": "师承/影响", "bidirectional": false, "definition": "A 在思想、技法或教育上直接培育或深刻影响了 B", "inverse": "受业于/受影响于"},
+    "提出/阐释": {"label": "提出/阐释", "bidirectional": false, "definition": "A 首次提出或被明确归属于概念/命题 B，或在文献中系统阐释 B"},
+    "著录/引证": {"label": "著录/引证", "bidirectional": false, "definition": "文献 A 记录、评论或引用了实体 B"},
+    "演变/转化": {"label": "演变/转化", "bidirectional": false, "definition": "概念/形式 A 在历史中演化为 B，或思想从 A 转化至 B"},
+    "批评/回应": {"label": "批评/回应", "bidirectional": false, "definition": "A 对 B 的观点/作品提出批评、反驳或回应"},
+    "创作/设计": {"label": "创作/设计", "bidirectional": false, "definition": "人物 A 创作或设计了作品/器物 B"},
+    "任教/任职": {"label": "任教/任职", "bidirectional": false, "definition": "人物 A 在机构 B 任教或任职"},
+    "成员/参与": {"label": "成员/参与", "bidirectional": false, "definition": "人物/作品 A 属于流派/机构 B 或参与事件 B"},
+    "传播/转移": {"label": "传播/转移", "bidirectional": false, "definition": "思想/人物/制度从 A 地或 A 机构传播、转移至 B 地或 B 机构"}
+  },
+  "verification": {
+    "source_annotation_rule": "每条知识元与关系至少关联 1 个 source_id；一手文献须精确到章节/页码；二手文献精确到页码或章节。",
+    "entity_disambiguation": "同名实体以生卒年、国籍、机构三者交叉消歧；中文译名以学界通行译名为准，括注原文。",
+    "relation_confidence": "confidence ∈ [0,1]：0.9+ 为一手文献直接载明；0.7–0.9 为≥2个独立二手来源互证；0.5–0.7 为单一可靠二手来源；<0.5 不入库。",
+    "noise_filter": "剔除：(1)仅有视觉相似而无文献证据的形式类比；(2)泛设计现象（如一般工业产品）而无设计史论关联；(3)网络自媒体、拍卖行宣传文案等非学术来源；(4)AI生成或无法溯源的断言。"
+  }
+}

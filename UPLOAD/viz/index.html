@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设计史论双专题知识图谱 | Design History Knowledge Graph</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  :root {
+    --bg: #f8f9fa; --panel: #ffffff; --text: #212529; --muted: #6c757d;
+    --border: #dee2e6; --accent: #d6336c;
+    --c-person: #4c78a8; --c-artifact: #f58518; --c-concept: #54a24b;
+    --c-document: #b279a2; --c-movement: #e45756; --c-event: #72b7b2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+  header { background: #1a1d20; color: white; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  header h1 { margin: 0; font-size: 19px; font-weight: 600; }
+  header p { margin: 4px 0 0; font-size: 12px; color: #adb5bd; }
+  .tabs { display: flex; gap: 6px; }
+  .tabs button { background: #343a40; color: #dee2e6; border: 1px solid #495057; border-radius: 6px; padding: 7px 14px; font-size: 13px; cursor: pointer; }
+  .tabs button.active { background: var(--accent); border-color: var(--accent); color: white; font-weight: 600; }
+  .layout { display: flex; height: calc(100vh - 68px); }
+  .sidebar { width: 290px; background: var(--panel); border-right: 1px solid var(--border); overflow-y: auto; padding: 16px; flex-shrink: 0; }
+  .sidebar h3 { font-size: 13px; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+  .filter-group { margin-bottom: 16px; }
+  .filter-group label { display: flex; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 6px; cursor: pointer; }
+  .filter-group input[type="checkbox"] { accent-color: var(--accent); }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .stats { background: #f1f3f5; border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.8; margin-bottom: 16px; }
+  .stats strong { color: var(--accent); }
+  .search-box { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 13px; margin-bottom: 12px; }
+  #graph { flex: 1; position: relative; }
+  svg { width: 100%; height: 100%; display: block; }
+  .node { cursor: pointer; stroke: #fff; stroke-width: 1.5px; }
+  .node:hover { stroke: #000; stroke-width: 2.5px; }
+  .node.cross-border { stroke: #c92a2a; stroke-width: 2.5px; }
+  .link { stroke: #adb5bd; stroke-opacity: 0.5; stroke-width: 1px; }
+  .link.dashed { stroke-dasharray: 4,3; }
+  .link.cross { stroke: #c92a2a; stroke-opacity: 0.9; stroke-width: 2px; }
+  .label { font-size: 10px; fill: #343a40; pointer-events: none; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 2.5px; stroke-linejoin: round; }
+  .tooltip { position: absolute; background: rgba(20,22,25,0.94); color: white; padding: 10px 12px; border-radius: 6px; font-size: 12px; pointer-events: none; opacity: 0; transition: opacity 0.15s; max-width: 290px; line-height: 1.6; z-index: 10; }
+  .tooltip b { color: #ffd43b; }
+  .controls { position: absolute; bottom: 16px; right: 16px; display: flex; gap: 8px; }
+  .controls button { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+  .controls button:hover { background: #e9ecef; }
+  .relation-legend { font-size: 11px; line-height: 1.9; color: var(--muted); }
+  .relation-legend span { display: inline-block; width: 18px; height: 2px; background: #adb5bd; vertical-align: middle; margin-right: 6px; }
+  .relation-legend span.dashed { background: repeating-linear-gradient(90deg,#adb5bd 0,#adb5bd 4px,transparent 4px,transparent 7px); }
+  .relation-legend span.cross { background: #c92a2a; height: 3px; }
+  .hint { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>设计史论双专题知识图谱</h1>
+    <p id="subtitle">专题一：包豪斯设计思想与现代主义设计教育传播（1919–1968）</p>
+  </div>
+  <div class="tabs">
+    <button id="tab0" class="active" onclick="switchTopic(0)">专题一 · 包豪斯</button>
+    <button id="tab1" onclick="switchTopic(1)">专题二 · 世界流派</button>
+    <button id="tab2" onclick="switchTopic(2)">跨专题关联</button>
+  </div>
+</header>
+<div class="layout">
+  <div class="sidebar">
+    <div class="stats" id="stats"></div>
+    <h3>检索</h3>
+    <input type="text" class="search-box" id="search" placeholder="搜索人物/概念/作品…">
+    <h3>实体类型筛选</h3>
+    <div class="filter-group" id="typeFilters"></div>
+    <h3>关系图例</h3>
+    <div class="relation-legend" id="relLegend"></div>
+    <div class="hint" id="hint"></div>
+  </div>
+  <div id="graph">
+    <svg id="svg"></svg>
+    <div class="tooltip" id="tooltip"></div>
+    <div class="controls">
+      <button onclick="window.resetZoom&&resetZoom()">重置视图</button>
+      <button onclick="window.toggleLabels&&toggleLabels()">切换标签</button>
+    </div>
+  </div>
+</div>
+<script>
+const COLORS = {person:'#4c78a8',artifact:'#f58518',concept:'#54a24b',document:'#b279a2',movement:'#e45756',event:'#72b7b2'};
+const TYPE_LABEL = {person:'人物',artifact:'作品/器物',concept:'概念',document:'文献',movement:'流派/制度',event:'事件'};
+const TITLES = [
+  '专题一：包豪斯设计思想与现代主义设计教育传播（1919–1968）',
+  '专题二：世界现代设计史流派并行脉络（1890–1981）',
+  '跨专题关联：世界流派 ↔ 包豪斯（红色边为跨专题关系，红框为包豪斯专题实体）'
+];
+let DATASETS = [], currentTopic = 0, sim = null, svg = null, g = null, zoom = null;
+let activeTypes = new Set(Object.keys(COLORS)), showLabels = true;
+
+Promise.all([
+  fetch('../data/entities.json').then(r=>r.json()),
+  fetch('../data/relations.json').then(r=>r.json()),
+  fetch('../data/topics/world-modern/entities.json').then(r=>r.json()),
+  fetch('../data/topics/world-modern/relations.json').then(r=>r.json()),
+  fetch('../data/sources.json').then(r=>r.json()),
+  fetch('../data/topics/world-modern/sources.json').then(r=>r.json())
+]).then(([e1,r1,e2,r2,s1,s2])=>{
+  DATASETS = [
+    {entities:e1.entities, relations:r1.relations, sources:s1.statistics.total, cross:false},
+    {entities:e2.entities, relations:r2.relations, sources:s2.statistics.total, cross:false},
+    {entities:e1.entities.concat(e2.entities), relations:r1.relations.concat(r2.relations), sources:s1.statistics.total+s2.statistics.total, cross:true}
+  ];
+  setupGraph();
+  // 支持 #t1 / #t2 / #cross 直接定位视图，便于分享与验证
+  const h = location.hash;
+  switchTopic(h==='#t2'?1:(h==='#cross'?2:0));
+}).catch(err=>{
+  document.getElementById('stats').innerHTML='<span style="color:#c92a2a">数据加载失败：'+err+'</span>';
+});
+
+function setupGraph(){
+  const width = document.getElementById('graph').clientWidth;
+  const height = document.getElementById('graph').clientHeight;
+  svg = d3.select('#svg').attr('viewBox',`0 0 ${width} ${height}`);
+  g = svg.append('g');
+  zoom = d3.zoom().scaleExtent([0.3,6]).on('zoom', e=>g.attr('transform',e.transform));
+  svg.call(zoom);
+  window.resetZoom=()=>svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity);
+  window.toggleLabels=()=>{ showLabels=!showLabels; g.selectAll('.label').style('display',showLabels?'block':'none'); };
+}
+
+function switchTopic(idx){
+  currentTopic = idx;
+  for(let i=0;i<3;i++) document.getElementById('tab'+i).classList.toggle('active',i===idx);
+  document.getElementById('subtitle').textContent = TITLES[idx];
+  const ds = DATASETS[idx];
+  let entities = ds.entities, relations = ds.relations;
+
+  // 单专题视图剔除跨专题边（其目标实体在另一专题中，不在本视图节点集内）
+  if(idx!==2) relations = relations.filter(r=>!r.cross_topic);
+
+  // 跨专题模式仅显示跨专题关系及其端点，加一度邻域
+  if(idx===2){
+    const crossRels = relations.filter(r=>r.cross_topic);
+    const ids = new Set();
+    crossRels.forEach(r=>{ids.add(r.subject);ids.add(r.object);});
+    // 加入与这些端点直接相连的一度邻域，呈现结构耦合
+    relations.forEach(r=>{
+      if(ids.has(r.subject)&&ids.has(r.object)&&r.relation!=='著录/引证') { /* keep */ }
+    });
+    const ids2 = new Set(ids);
+    relations.forEach(r=>{ if(ids.has(r.subject)) ids2.add(r.object); if(ids.has(r.object)) ids2.add(r.subject); });
+    entities = entities.filter(e=>ids2.has(e.id));
+    relations = relations.filter(r=>ids2.has(r.subject)&&ids2.has(r.object)&&r.relation!=='著录/引证');
+  }
+
+  const degree = new Map(entities.map(e=>[e.id,0]));
+  relations.forEach(r=>{ degree.set(r.subject,(degree.get(r.subject)||0)+1); degree.set(r.object,(degree.get(r.object)||0)+1); });
+  const nodes = entities.map(e=>({...e, degree:degree.get(e.id)||0}));
+  const links = relations.map(r=>({...r}));
+  const bauhausIds = new Set(DATASETS[0].entities.map(e=>e.id));
+
+  // 统计
+  const top = nodes.slice().sort((a,b)=>b.degree-a.degree).slice(0,3).map(n=>n.name_zh).join('、');
+  document.getElementById('stats').innerHTML =
+    `<strong>${nodes.length}</strong> 知识元<br><strong>${links.length}</strong> 知识关系<br><strong>${ds.sources}</strong> 文献来源<br>高中心性：${top}`;
+  document.getElementById('hint').innerHTML = idx===2
+    ? '红框节点来自专题一（包豪斯）。跨专题关系揭示制造联盟、风格派、构成主义与包豪斯的结构耦合。'
+    : '拖拽节点调整布局，滚轮缩放；悬停查看详情。可切换专题查看不同子图。';
+
+  // 筛选器
+  const tf = document.getElementById('typeFilters'); tf.innerHTML='';
+  Object.keys(COLORS).forEach(t=>{
+    const cnt = nodes.filter(e=>e.type===t).length; if(!cnt) return;
+    const l=document.createElement('label');
+    l.innerHTML=`<input type="checkbox" checked data-type="${t}"><span class="legend-dot" style="background:${COLORS[t]}"></span>${TYPE_LABEL[t]} (${cnt})`;
+    tf.appendChild(l);
+    l.querySelector('input').addEventListener('change',ev=>{
+      ev.target.checked?activeTypes.add(t):activeTypes.delete(t); update();
+    });
+  });
+  activeTypes = new Set(Object.keys(COLORS));
+  const rels=[...new Set(relations.map(r=>r.relation))];
+  document.getElementById('relLegend').innerHTML = rels.map((r,i)=>
+    `<div><span class="${r==='批评/回应'||r==='传播/转移'?'dashed':''}"></span>${r}</div>`).join('') +
+    (idx===2?'<div><span class="cross"></span>跨专题关系</div>':'');
+
+  if(sim) sim.stop();
+  g.selectAll('*').remove();
+  const width=document.getElementById('graph').clientWidth, height=document.getElementById('graph').clientHeight;
+  // D3 forceLink 读取 source/target 字段；数据使用 subject/object，故构造时映射
+  const d3links = links.map(l=>({...l, source:l.subject, target:l.object}));
+  sim = d3.forceSimulation(nodes)
+    .force('link', d3.forceLink(d3links).id(d=>d.id).distance(d=>d.cross_topic?110:(d.relation==='师承/影响'?70:90)).strength(0.35))
+    .force('charge', d3.forceManyBody().strength(nodes.length>250?-260:-180))
+    .force('center', d3.forceCenter(width/2,height/2))
+    .force('collide', d3.forceCollide().radius(d=>6+Math.sqrt(d.degree)*2));
+
+  let linkSel,nodeSel,labelSel;
+  function update(){
+    const visNodes=nodes.filter(n=>activeTypes.has(n.type));
+    const visIds=new Set(visNodes.map(n=>n.id));
+    // 每次更新重建 d3 链接对象，避免旧引用导致节点查找失败
+    const d3links = links.filter(l=>visIds.has(l.subject)&&visIds.has(l.object))
+                         .map(l=>({...l, source:l.subject, target:l.object}));
+    linkSel=g.selectAll('.link').data(d3links,d=>d.id).join('line')
+      .attr('class',d=>'link'+(d.cross_topic?' cross':(d.relation==='批评/回应'||d.relation==='传播/转移'?' dashed':'')));
+    nodeSel=g.selectAll('.node').data(visNodes,d=>d.id).join('circle')
+      .attr('class',d=>'node'+(idx===2&&bauhausIds.has(d.id)?' cross-border':''))
+      .attr('r',d=>5+Math.sqrt(d.degree)*2)
+      .attr('fill',d=>COLORS[d.type])
+      .on('mouseover',showTip).on('mouseout',hideTip)
+      .call(d3.drag().on('start',dragstart).on('drag',dragged).on('end',dragend));
+    labelSel=g.selectAll('.label').data(visNodes,d=>d.id).join('text')
+      .attr('class','label').text(d=>d.name_zh).style('display',showLabels?'block':'none');
+    sim.nodes(visNodes); sim.force('link').links(d3links); sim.alpha(0.8).restart();
+  }
+  sim.on('tick',()=>{
+    linkSel?.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+    nodeSel?.attr('cx',d=>d.x).attr('cy',d=>d.y);
+    labelSel?.attr('x',d=>d.x).attr('y',d=>d.y-8-Math.sqrt(d.degree));
+  });
+  function dragstart(ev,d){if(!ev.active)sim.alphaTarget(0.3).restart();d.fx=d.x;d.fy=d.y;}
+  function dragged(ev,d){d.fx=ev.x;d.fy=ev.y;}
+  function dragend(ev,d){if(!ev.active)sim.alphaTarget(0);d.fx=null;d.fy=null;}
+  function showTip(ev,d){
+    const tip=document.getElementById('tooltip');
+    const desc=d.definition||d.roles?.join('、')||d.medium||d.doc_type||d.period||'';
+    const topic=d.id.startsWith('W')?'专题二 · 世界流派':'专题一 · 包豪斯';
+    tip.innerHTML=`<b>${d.name_zh}</b><br>${d.name_orig||''}<br><span style="color:#ced4da">${topic} · ${TYPE_LABEL[d.type]} · 关联 ${d.degree} 条</span><br>${desc}`;
+    tip.style.opacity=1;
+    const rect=document.getElementById('graph').getBoundingClientRect();
+    tip.style.left=(ev.clientX-rect.left+12)+'px'; tip.style.top=(ev.clientY-rect.top+12)+'px';
+  }
+  function hideTip(){document.getElementById('tooltip').style.opacity=0;}
+  document.getElementById('search').oninput=ev=>{
+    const q=ev.target.value.trim();
+    if(!q){nodeSel?.attr('opacity',1);labelSel?.attr('opacity',1);return;}
+    const match=d=>(d.name_zh.includes(q)||(d.name_orig||'').toLowerCase().includes(q.toLowerCase()))?1:0.12;
+    nodeSel?.attr('opacity',match); labelSel?.attr('opacity',match);
+  };
+  window._update=update;
+  update();
+}
+</script>
+</body>
+</html>

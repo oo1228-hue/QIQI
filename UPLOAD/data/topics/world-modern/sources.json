@@ -1,0 +1,408 @@
+{
+  "sources": [
+    {
+      "id": "WS001",
+      "type": "primary",
+      "author": "John Ruskin",
+      "year": 1853,
+      "title_orig": "The Stones of Venice",
+      "title_zh": "威尼斯之石",
+      "publisher": "London: Smith, Elder & Co.",
+      "note": "提出'忠实于材料'与手工艺伦理，工艺美术运动理论基石",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS002",
+      "type": "primary",
+      "author": "William Morris",
+      "year": 1890,
+      "title_orig": "News from Nowhere",
+      "title_zh": "乌有乡消息",
+      "publisher": "London: Routledge",
+      "note": "以虚构未来批判工业化，工艺美术运动社会理想",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS003",
+      "type": "primary",
+      "author": "Hermann Muthesius",
+      "year": 1904,
+      "title_orig": "Das englische Haus",
+      "title_zh": "英国住宅",
+      "publisher": "Berlin: Ernst Wasmuth",
+      "note": "系统引介英国住宅改革，影响制造联盟取向",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS004",
+      "type": "primary",
+      "author": "Peter Behrens",
+      "year": 1909,
+      "title_orig": "Der moderne Bau",
+      "title_zh": "现代建筑",
+      "publisher": "In: Der deutsche Werkbund",
+      "note": "提出工业时代建筑的类型化与标准化主张",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS005",
+      "type": "primary",
+      "author": "Adolf Loos",
+      "year": 1908,
+      "title_orig": "Ornament und Verbrechen",
+      "title_zh": "装饰与罪恶",
+      "publisher": "In: Aufsätze 1900–1930",
+      "note": "将装饰批判提升为现代设计伦理命题",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS006",
+      "type": "primary",
+      "author": "Henry van de Velde",
+      "year": 1907,
+      "title_orig": "Die neue Ästhetik",
+      "title_zh": "新美学",
+      "publisher": "In: Der deutsche Werkbund",
+      "note": "主张艺术个性与工业生产的调和",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS007",
+      "type": "primary_journal",
+      "author": "Theo van Doesburg (ed.)",
+      "year": 1917,
+      "title_orig": "De Stijl",
+      "title_zh": "风格派",
+      "publisher": "Leiden: De Stijl, 1917–1931",
+      "note": "风格派机关刊物，刊载宣言与理论论文",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS008",
+      "type": "primary",
+      "author": "Piet Mondrian",
+      "year": 1920,
+      "title_orig": "Le Néo-Plasticisme",
+      "title_zh": "新造型主义",
+      "publisher": "Paris: Librairie Générale",
+      "note": "新造型主义理论经典文本",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS009",
+      "type": "primary",
+      "author": "Theo van Doesburg",
+      "year": 1924,
+      "title_orig": "Tot een beeldende architectuur",
+      "title_zh": "迈向造型建筑",
+      "publisher": "De Stijl 6/7",
+      "note": "提出要素主义与对角线构成",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS010",
+      "type": "primary",
+      "author": "Vladimir Tatlin",
+      "year": 1920,
+      "title_orig": "O tvorchestve materiala",
+      "title_zh": "论材料的创造",
+      "publisher": "Moskva: IZO",
+      "note": "构成主义材料观宣言性文本",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS011",
+      "type": "primary",
+      "author": "Naum Gabo; Antoine Pevsner",
+      "year": 1920,
+      "title_orig": "Realistisches Manifest",
+      "title_zh": "现实主义宣言",
+      "publisher": "Moskva",
+      "note": "构成主义空间—时间—运动纲领",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS012",
+      "type": "primary",
+      "author": "El Lissitzky",
+      "year": 1919,
+      "title_orig": "Beat the Whites with the Red Wedge",
+      "title_zh": "用红色楔子击打白色",
+      "publisher": "Vitebsk: Unovis",
+      "note": "构成主义政治海报经典",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS013",
+      "type": "primary",
+      "author": "Kazimir Malevich",
+      "year": 1920,
+      "title_orig": "Ot ploskosti v prostranstvo",
+      "title_zh": "从平面到空间",
+      "publisher": "Moskva: VKhUTEMAS",
+      "note": "至上主义空间构成理论",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS014",
+      "type": "primary",
+      "author": "Amédée Ozenfant; Charles-Édouard Jeanneret",
+      "year": 1918,
+      "title_orig": "Après le cubisme",
+      "title_zh": "立体主义之后",
+      "publisher": "Paris: Éditions des Commentaires",
+      "note": "纯粹主义宣言，反对立体主义主观化",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS015",
+      "type": "primary",
+      "author": "Le Corbusier",
+      "year": 1923,
+      "title_orig": "Vers une architecture",
+      "title_zh": "走向新建筑",
+      "publisher": "Paris: Éditions G. Crès",
+      "note": "提出'住宅是居住的机器'",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS016",
+      "type": "primary",
+      "author": "Henry-Russell Hitchcock; Philip Johnson",
+      "year": 1932,
+      "title_orig": "The International Style",
+      "title_zh": "国际风格",
+      "publisher": "New York: W.W. Norton",
+      "note": "MoMA展览同名图录，命名国际主义风格",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS017",
+      "type": "primary",
+      "author": "Robert Venturi",
+      "year": 1966,
+      "title_orig": "Complexity and Contradiction in Architecture",
+      "title_zh": "建筑的复杂性与矛盾性",
+      "publisher": "New York: MoMA",
+      "note": "后现代主义设计理论起点",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS018",
+      "type": "primary",
+      "author": "Ettore Sottsass",
+      "year": 1981,
+      "title_orig": "Memphis: una nuova dimensione del design",
+      "title_zh": "孟菲斯：设计的新维度",
+      "publisher": "Milano: Memphis Milano",
+      "note": "孟菲斯集团成立宣言性文本",
+      "reliability": "一手"
+    },
+    {
+      "id": "WS019",
+      "type": "secondary",
+      "author": "Reyner Banham",
+      "year": 1960,
+      "title_orig": "Theory and Design in the First Machine Age",
+      "title_zh": "第一机械时代的理论与设计",
+      "publisher": "London: Architectural Press",
+      "note": "机器美学谱系的经典史论",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS020",
+      "type": "secondary",
+      "author": "Nikolaus Pevsner",
+      "year": 1936,
+      "title_orig": "Pioneers of Modern Design",
+      "title_zh": "现代设计的先驱",
+      "publisher": "London: Faber & Faber",
+      "note": "确立从莫里斯到包豪斯的线性叙事",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS021",
+      "type": "secondary",
+      "author": "Penny Sparke",
+      "year": 1986,
+      "title_orig": "Design: A Brief History",
+      "title_zh": "设计简史",
+      "publisher": "London: Cassell",
+      "note": "设计史通论，覆盖流派并行脉络",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS022",
+      "type": "secondary",
+      "author": "Charlotte Fiell; Peter Fiell",
+      "year": 1997,
+      "title_orig": "1000 Chairs",
+      "title_zh": "椅子1000",
+      "publisher": "Köln: Taschen",
+      "note": "家具设计图像著录（作品核验）",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS023",
+      "type": "secondary",
+      "author": "王受之",
+      "year": 2002,
+      "title_orig": "世界现代设计史",
+      "title_zh": "世界现代设计史",
+      "publisher": "北京：中国青年出版社",
+      "note": "中文设计史通论，流派分期依据",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS024",
+      "type": "secondary",
+      "author": "李砚祖",
+      "year": 2003,
+      "title_orig": "艺术设计概论",
+      "title_zh": "艺术设计概论",
+      "publisher": "武汉：湖北美术出版社",
+      "note": "设计学理论概念规范",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS025",
+      "type": "secondary",
+      "author": "Fiel, C. & P.",
+      "year": 2005,
+      "title_orig": "Graphic Design for the 20th Century",
+      "title_zh": "20世纪平面设计",
+      "publisher": "Köln: Taschen",
+      "note": "平面作品图像著录",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS026",
+      "type": "image_catalog",
+      "author": "The Museum of Modern Art",
+      "year": 1984,
+      "title_orig": "Catalog of the Collection",
+      "title_zh": "MoMA馆藏目录",
+      "publisher": "New York: MoMA",
+      "note": "核心作品馆藏与年代核验",
+      "reliability": "馆藏著录"
+    },
+    {
+      "id": "WS027",
+      "type": "image_catalog",
+      "author": "Victoria and Albert Museum",
+      "year": 2001,
+      "title_orig": "Art Nouveau and Art Deco",
+      "title_zh": "新艺术与装饰艺术",
+      "publisher": "London: V&A Publications",
+      "note": "器物馆藏著录与图像来源",
+      "reliability": "馆藏著录"
+    },
+    {
+      "id": "WS028",
+      "type": "archive",
+      "author": "Bauhaus-Archiv",
+      "year": 1970,
+      "title_orig": "Bauhaus-Archiv Bestandsverzeichnis",
+      "title_zh": "包豪斯档案馆藏目录",
+      "publisher": "Berlin: Bauhaus-Archiv",
+      "note": "跨专题人物与文献核验（与包豪斯专题共享）",
+      "reliability": "档案"
+    },
+    {
+      "id": "WS029",
+      "type": "archive",
+      "author": "Memphis Milano Archive",
+      "year": 1981,
+      "title_orig": "Memphis Collection Catalogue",
+      "title_zh": "孟菲斯藏品目录",
+      "publisher": "Milano: Memphis Milano",
+      "note": "孟菲斯作品与作者核验",
+      "reliability": "档案"
+    },
+    {
+      "id": "WS030",
+      "type": "database",
+      "author": "JSTOR / Art & Architecture Source",
+      "year": 2020,
+      "title_orig": "JSTOR Database",
+      "title_zh": "JSTOR学术数据库",
+      "publisher": "https://www.jstor.org",
+      "note": "文献互证与出版年核验",
+      "reliability": "数据库"
+    },
+    {
+      "id": "WS031",
+      "type": "secondary",
+      "author": "Sigrid Wortmann Weltge",
+      "year": 1993,
+      "title_orig": "Bauhaus Textiles",
+      "title_zh": "包豪斯织物",
+      "publisher": "London: Thames & Hudson",
+      "note": "纺织设计跨专题对照",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS033",
+      "type": "secondary",
+      "author": "Magdalena Droste",
+      "year": 2006,
+      "title_orig": "Bauhaus",
+      "title_zh": "包豪斯",
+      "publisher": "Köln: Taschen",
+      "note": "包豪斯与并行流派关系核验（跨专题）",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS034",
+      "type": "secondary",
+      "author": "Catherine Cooke",
+      "year": 1985,
+      "title_orig": "The Russian Avant-Garde",
+      "title_zh": "俄国先锋派",
+      "publisher": "London: Studio Vista",
+      "note": "构成主义与至上主义谱系",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS035",
+      "type": "secondary",
+      "author": "Iain Boyd Whyte",
+      "year": 1985,
+      "title_orig": "Art and Architecture in the Age of Expressionism",
+      "title_zh": "表现主义时代的艺术与建筑",
+      "publisher": "Cambridge: CUP",
+      "note": "维也纳与德国表现主义脉络",
+      "reliability": "二手"
+    },
+    {
+      "id": "WS036",
+      "type": "secondary",
+      "author": "Gillian Naylor",
+      "year": 1971,
+      "title_orig": "The Bauhaus Reassessed",
+      "title_zh": "包豪斯再评价",
+      "publisher": "London: Herbert Press",
+      "note": "包豪斯与制造联盟/风格派关系",
+      "reliability": "二手"
+    }
+  ],
+  "statistics": {
+    "total": 35,
+    "by_type": {
+      "primary": 17,
+      "primary_journal": 1,
+      "secondary": 12,
+      "image_catalog": 2,
+      "archive": 2,
+      "database": 1
+    },
+    "by_language": {
+      "English": 20,
+      "French": 4,
+      "German": 7,
+      "Chinese": 3,
+      "Russian": 2
+    },
+    "note": "WS032 已按去噪规则剔除（非设计史论核心范畴）"
+  }
+}

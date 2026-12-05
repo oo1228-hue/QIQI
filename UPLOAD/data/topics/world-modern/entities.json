@@ -1,0 +1,2491 @@
+{
+  "entities": [
+    {
+      "id": "WP001",
+      "type": "person",
+      "name_zh": "威廉·莫里斯",
+      "name_orig": "William Morris",
+      "birth": 1834,
+      "death": 1896,
+      "nationality": "英国",
+      "roles": [
+        "设计师",
+        "社会活动家",
+        "工艺美术运动代表"
+      ],
+      "source_ids": [
+        "WS001",
+        "WS002",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WP002",
+      "type": "person",
+      "name_zh": "约翰·罗斯金",
+      "name_orig": "John Ruskin",
+      "birth": 1819,
+      "death": 1900,
+      "nationality": "英国",
+      "roles": [
+        "批评家",
+        "理论家"
+      ],
+      "source_ids": [
+        "WS001",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WP003",
+      "type": "person",
+      "name_zh": "赫克托·吉马德",
+      "name_orig": "Hector Guimard",
+      "birth": 1867,
+      "death": 1942,
+      "nationality": "法国",
+      "roles": [
+        "建筑师",
+        "新艺术代表"
+      ],
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP004",
+      "type": "person",
+      "name_zh": "维克多·霍塔",
+      "name_orig": "Victor Horta",
+      "birth": 1861,
+      "death": 1947,
+      "nationality": "比利时",
+      "roles": [
+        "建筑师",
+        "新艺术代表"
+      ],
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP005",
+      "type": "person",
+      "name_zh": "查尔斯·雷尼·麦金托什",
+      "name_orig": "Charles Rennie Mackintosh",
+      "birth": 1868,
+      "death": 1928,
+      "nationality": "苏格兰",
+      "roles": [
+        "建筑师",
+        "格拉斯哥学派"
+      ],
+      "source_ids": [
+        "WS035",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP006",
+      "type": "person",
+      "name_zh": "奥托·瓦格纳",
+      "name_orig": "Otto Wagner",
+      "birth": 1841,
+      "death": 1918,
+      "nationality": "奥地利",
+      "roles": [
+        "建筑师",
+        "分离派先驱"
+      ],
+      "source_ids": [
+        "WS035",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WP007",
+      "type": "person",
+      "name_zh": "约瑟夫·霍夫曼",
+      "name_orig": "Josef Hoffmann",
+      "birth": 1870,
+      "death": 1956,
+      "nationality": "奥地利",
+      "roles": [
+        "设计师",
+        "维也纳工坊创始人"
+      ],
+      "source_ids": [
+        "WS035",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WP008",
+      "type": "person",
+      "name_zh": "科罗曼·莫塞尔",
+      "name_orig": "Koloman Moser",
+      "birth": 1868,
+      "death": 1918,
+      "nationality": "奥地利",
+      "roles": [
+        "设计师",
+        "维也纳工坊创始人"
+      ],
+      "source_ids": [
+        "WS035"
+      ]
+    },
+    {
+      "id": "WP009",
+      "type": "person",
+      "name_zh": "古斯塔夫·克里姆特",
+      "name_orig": "Gustav Klimt",
+      "birth": 1862,
+      "death": 1918,
+      "nationality": "奥地利",
+      "roles": [
+        "画家",
+        "分离派创始人"
+      ],
+      "source_ids": [
+        "WS035"
+      ]
+    },
+    {
+      "id": "WP010",
+      "type": "person",
+      "name_zh": "埃米尔·盖勒",
+      "name_orig": "Émile Gallé",
+      "birth": 1846,
+      "death": 1904,
+      "nationality": "法国",
+      "roles": [
+        "玻璃工艺师",
+        "南锡学派"
+      ],
+      "source_ids": [
+        "WS027"
+      ]
+    },
+    {
+      "id": "WP011",
+      "type": "person",
+      "name_zh": "赫尔曼·穆特修斯",
+      "name_orig": "Hermann Muthesius",
+      "birth": 1861,
+      "death": 1927,
+      "nationality": "德国",
+      "roles": [
+        "理论家",
+        "制造联盟创始人"
+      ],
+      "source_ids": [
+        "WS003",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP012",
+      "type": "person",
+      "name_zh": "彼得·贝伦斯",
+      "name_orig": "Peter Behrens",
+      "birth": 1868,
+      "death": 1940,
+      "nationality": "德国",
+      "roles": [
+        "设计师",
+        "建筑师",
+        "制造联盟代表"
+      ],
+      "source_ids": [
+        "WS004",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP013",
+      "type": "person",
+      "name_zh": "亨利·凡·德·维尔德",
+      "name_orig": "Henry van de Velde",
+      "birth": 1863,
+      "death": 1957,
+      "nationality": "比利时",
+      "roles": [
+        "设计师",
+        "理论家",
+        "制造联盟论争方"
+      ],
+      "source_ids": [
+        "WS006",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP014",
+      "type": "person",
+      "name_zh": "皮特·蒙德里安",
+      "name_orig": "Piet Mondrian",
+      "birth": 1872,
+      "death": 1944,
+      "nationality": "荷兰",
+      "roles": [
+        "画家",
+        "风格派代表"
+      ],
+      "source_ids": [
+        "WS007",
+        "WS008",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP015",
+      "type": "person",
+      "name_zh": "特奥·凡·杜斯堡",
+      "name_orig": "Theo van Doesburg",
+      "birth": 1883,
+      "death": 1931,
+      "nationality": "荷兰",
+      "roles": [
+        "画家",
+        "理论家",
+        "风格派发起者"
+      ],
+      "source_ids": [
+        "WS007",
+        "WS009",
+        "WS025"
+      ]
+    },
+    {
+      "id": "WP016",
+      "type": "person",
+      "name_zh": "赫里特·里特维尔德",
+      "name_orig": "Gerrit Rietveld",
+      "birth": 1888,
+      "death": 1964,
+      "nationality": "荷兰",
+      "roles": [
+        "家具设计师",
+        "建筑师"
+      ],
+      "source_ids": [
+        "WS007",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WP017",
+      "type": "person",
+      "name_zh": "巴特·凡·德·列克",
+      "name_orig": "Bart van der Leck",
+      "birth": 1876,
+      "death": 1958,
+      "nationality": "荷兰",
+      "roles": [
+        "画家",
+        "风格派成员"
+      ],
+      "source_ids": [
+        "WS007"
+      ]
+    },
+    {
+      "id": "WP018",
+      "type": "person",
+      "name_zh": "维尔莫斯·胡萨尔",
+      "name_orig": "Vilmos Huszár",
+      "birth": 1884,
+      "death": 1960,
+      "nationality": "匈牙利/荷兰",
+      "roles": [
+        "画家",
+        "风格派成员"
+      ],
+      "source_ids": [
+        "WS007"
+      ]
+    },
+    {
+      "id": "WP019",
+      "type": "person",
+      "name_zh": "弗拉基米尔·塔特林",
+      "name_orig": "Vladimir Tatlin",
+      "birth": 1885,
+      "death": 1953,
+      "nationality": "俄国",
+      "roles": [
+        "艺术家",
+        "构成主义代表"
+      ],
+      "source_ids": [
+        "WS010",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP020",
+      "type": "person",
+      "name_zh": "亚历山大·罗德钦科",
+      "name_orig": "Alexander Rodchenko",
+      "birth": 1891,
+      "death": 1956,
+      "nationality": "俄国",
+      "roles": [
+        "设计师",
+        "摄影师",
+        "构成主义"
+      ],
+      "source_ids": [
+        "WS012",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP021",
+      "type": "person",
+      "name_zh": "埃尔·利西茨基",
+      "name_orig": "El Lissitzky",
+      "birth": 1890,
+      "death": 1941,
+      "nationality": "俄国",
+      "roles": [
+        "艺术家",
+        "设计师",
+        "构成主义"
+      ],
+      "source_ids": [
+        "WS012",
+        "WS013",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP022",
+      "type": "person",
+      "name_zh": "娜塔莉亚·冈察洛娃",
+      "name_orig": "Natalia Goncharova",
+      "birth": 1881,
+      "death": 1962,
+      "nationality": "俄国",
+      "roles": [
+        "画家",
+        "辐射主义"
+      ],
+      "source_ids": [
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP023",
+      "type": "person",
+      "name_zh": "米哈伊尔·拉里奥诺夫",
+      "name_orig": "Mikhail Larionov",
+      "birth": 1881,
+      "death": 1964,
+      "nationality": "俄国",
+      "roles": [
+        "画家",
+        "辐射主义创始人"
+      ],
+      "source_ids": [
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP024",
+      "type": "person",
+      "name_zh": "安托万·佩夫斯纳",
+      "name_orig": "Antoine Pevsner",
+      "birth": 1886,
+      "death": 1962,
+      "nationality": "俄国/法国",
+      "roles": [
+        "雕塑家",
+        "构成主义"
+      ],
+      "source_ids": [
+        "WS011",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP025",
+      "type": "person",
+      "name_zh": "瑙姆·加博",
+      "name_orig": "Naum Gabo",
+      "birth": 1890,
+      "death": 1977,
+      "nationality": "俄国/英国",
+      "roles": [
+        "雕塑家",
+        "构成主义理论家"
+      ],
+      "source_ids": [
+        "WS011",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP026",
+      "type": "person",
+      "name_zh": "卡西米尔·马列维奇",
+      "name_orig": "Kazimir Malevich",
+      "birth": 1878,
+      "death": 1935,
+      "nationality": "俄国",
+      "roles": [
+        "画家",
+        "至上主义创始人"
+      ],
+      "source_ids": [
+        "WS013",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WP027",
+      "type": "person",
+      "name_zh": "勒·柯布西耶",
+      "name_orig": "Le Corbusier",
+      "birth": 1887,
+      "death": 1965,
+      "nationality": "瑞士/法国",
+      "roles": [
+        "建筑师",
+        "纯粹主义代表"
+      ],
+      "source_ids": [
+        "WS014",
+        "WS015",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP028",
+      "type": "person",
+      "name_zh": "阿梅代·奥尚方",
+      "name_orig": "Amédée Ozenfant",
+      "birth": 1886,
+      "death": 1966,
+      "nationality": "法国",
+      "roles": [
+        "画家",
+        "纯粹主义创始人"
+      ],
+      "source_ids": [
+        "WS014",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP029",
+      "type": "person",
+      "name_zh": "费尔南·莱热",
+      "name_orig": "Fernand Léger",
+      "birth": 1881,
+      "death": 1955,
+      "nationality": "法国",
+      "roles": [
+        "画家",
+        "机器美学"
+      ],
+      "source_ids": [
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP030",
+      "type": "person",
+      "name_zh": "阿道夫·路斯",
+      "name_orig": "Adolf Loos",
+      "birth": 1870,
+      "death": 1933,
+      "nationality": "奥地利",
+      "roles": [
+        "建筑师",
+        "批评家"
+      ],
+      "source_ids": [
+        "WS005",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WP031",
+      "type": "person",
+      "name_zh": "埃托雷·索特萨斯",
+      "name_orig": "Ettore Sottsass",
+      "birth": 1917,
+      "death": 2007,
+      "nationality": "意大利",
+      "roles": [
+        "设计师",
+        "孟菲斯创始人"
+      ],
+      "source_ids": [
+        "WS018",
+        "WS029"
+      ]
+    },
+    {
+      "id": "WP032",
+      "type": "person",
+      "name_zh": "亚历山德罗·门迪尼",
+      "name_orig": "Alessandro Mendini",
+      "birth": 1931,
+      "death": 2019,
+      "nationality": "意大利",
+      "roles": [
+        "设计师",
+        "理论家",
+        "反设计"
+      ],
+      "source_ids": [
+        "WS029",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP033",
+      "type": "person",
+      "name_zh": "米凯莱·德·卢基",
+      "name_orig": "Michele De Lucchi",
+      "birth": 1951,
+      "death": null,
+      "nationality": "意大利",
+      "roles": [
+        "设计师",
+        "孟菲斯成员"
+      ],
+      "source_ids": [
+        "WS029"
+      ]
+    },
+    {
+      "id": "WP034",
+      "type": "person",
+      "name_zh": "乔治·纳尔逊",
+      "name_orig": "George Nelson",
+      "birth": 1908,
+      "death": 1986,
+      "nationality": "美国",
+      "roles": [
+        "设计师",
+        "美国现代主义"
+      ],
+      "source_ids": [
+        "WS021",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WP035",
+      "type": "person",
+      "name_zh": "雷蒙德·罗维",
+      "name_orig": "Raymond Loewy",
+      "birth": 1893,
+      "death": 1986,
+      "nationality": "法国/美国",
+      "roles": [
+        "工业设计师",
+        "流线型代表"
+      ],
+      "source_ids": [
+        "WS021",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WP036",
+      "type": "person",
+      "name_zh": "亨利·德雷夫斯",
+      "name_orig": "Henry Dreyfuss",
+      "birth": 1904,
+      "death": 1972,
+      "nationality": "美国",
+      "roles": [
+        "工业设计师",
+        "人机工程学"
+      ],
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP037",
+      "type": "person",
+      "name_zh": "阿尔瓦·阿尔托",
+      "name_orig": "Alvar Aalto",
+      "birth": 1898,
+      "death": 1976,
+      "nationality": "芬兰",
+      "roles": [
+        "建筑师",
+        "设计师",
+        "有机现代主义"
+      ],
+      "source_ids": [
+        "WS021",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WP038",
+      "type": "person",
+      "name_zh": "汉斯·韦格纳",
+      "name_orig": "Hans Wegner",
+      "birth": 1914,
+      "death": 2007,
+      "nationality": "丹麦",
+      "roles": [
+        "家具设计师"
+      ],
+      "source_ids": [
+        "WS022",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP039",
+      "type": "person",
+      "name_zh": "阿纳·雅各布森",
+      "name_orig": "Arne Jacobsen",
+      "birth": 1902,
+      "death": 1971,
+      "nationality": "丹麦",
+      "roles": [
+        "建筑师",
+        "家具设计师"
+      ],
+      "source_ids": [
+        "WS022",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP040",
+      "type": "person",
+      "name_zh": "菲利普·斯塔克",
+      "name_orig": "Philippe Starck",
+      "birth": 1949,
+      "death": null,
+      "nationality": "法国",
+      "roles": [
+        "设计师",
+        "后现代"
+      ],
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP041",
+      "type": "person",
+      "name_zh": "理查德·汉密尔顿",
+      "name_orig": "Richard Hamilton",
+      "birth": 1922,
+      "death": 2011,
+      "nationality": "英国",
+      "roles": [
+        "艺术家",
+        "波普艺术"
+      ],
+      "source_ids": [
+        "WS025",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP042",
+      "type": "person",
+      "name_zh": "爱德华多·帕奥洛齐",
+      "name_orig": "Eduardo Paolozzi",
+      "birth": 1924,
+      "death": 2005,
+      "nationality": "英国",
+      "roles": [
+        "艺术家",
+        "波普先驱"
+      ],
+      "source_ids": [
+        "WS025"
+      ]
+    },
+    {
+      "id": "WP043",
+      "type": "person",
+      "name_zh": "安迪·沃霍尔",
+      "name_orig": "Andy Warhol",
+      "birth": 1928,
+      "death": 1987,
+      "nationality": "美国",
+      "roles": [
+        "艺术家",
+        "波普艺术"
+      ],
+      "source_ids": [
+        "WS025"
+      ]
+    },
+    {
+      "id": "WP044",
+      "type": "person",
+      "name_zh": "罗伯特·文丘里",
+      "name_orig": "Robert Venturi",
+      "birth": 1925,
+      "death": 2017,
+      "nationality": "美国",
+      "roles": [
+        "建筑师",
+        "后现代主义理论家"
+      ],
+      "source_ids": [
+        "WS017",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WP045",
+      "type": "person",
+      "name_zh": "丹尼斯·斯科特·布朗",
+      "name_orig": "Denise Scott Brown",
+      "birth": 1931,
+      "death": null,
+      "nationality": "南非/美国",
+      "roles": [
+        "建筑师",
+        "后现代主义理论家"
+      ],
+      "source_ids": [
+        "WS017"
+      ]
+    },
+    {
+      "id": "WP046",
+      "type": "person",
+      "name_zh": "查尔斯·摩尔",
+      "name_orig": "Charles Moore",
+      "birth": 1925,
+      "death": 1993,
+      "nationality": "美国",
+      "roles": [
+        "建筑师",
+        "后现代主义"
+      ],
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA001",
+      "type": "artifact",
+      "name_zh": "红蓝椅",
+      "name_orig": "Red-Blue Chair",
+      "year": 1917,
+      "creator_ids": [
+        "WP016"
+      ],
+      "medium": "家具",
+      "collection": "纽约MoMA藏；风格派三维宣言",
+      "source_ids": [
+        "WS007",
+        "WS022",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA002",
+      "type": "artifact",
+      "name_zh": "施罗德住宅",
+      "name_orig": "Schröder House",
+      "year": 1924,
+      "creator_ids": [
+        "WP016"
+      ],
+      "medium": "建筑",
+      "collection": "乌得勒支；世界遗产",
+      "source_ids": [
+        "WS007",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA003",
+      "type": "artifact",
+      "name_zh": "风格派管状家具",
+      "name_orig": "De Stijl Tubular Furniture",
+      "year": 1927,
+      "creator_ids": [
+        "WP016"
+      ],
+      "medium": "家具",
+      "collection": "里特维尔德设计",
+      "source_ids": [
+        "WS022"
+      ]
+    },
+    {
+      "id": "WA004",
+      "type": "artifact",
+      "name_zh": "《红黄蓝构成》",
+      "name_orig": "Composition with Red, Blue and Yellow",
+      "year": 1930,
+      "creator_ids": [
+        "WP014"
+      ],
+      "medium": "绘画",
+      "collection": "蒙德里安；新造型主义代表",
+      "source_ids": [
+        "WS008",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA005",
+      "type": "artifact",
+      "name_zh": "算术构成",
+      "name_orig": "Arithmetic Composition",
+      "year": 1930,
+      "creator_ids": [
+        "WP015"
+      ],
+      "medium": "绘画",
+      "collection": "杜斯堡；要素主义",
+      "source_ids": [
+        "WS009"
+      ]
+    },
+    {
+      "id": "WA006",
+      "type": "artifact",
+      "name_zh": "第三国际纪念塔",
+      "name_orig": "Monument to the Third International",
+      "year": 1919,
+      "creator_ids": [
+        "WP019"
+      ],
+      "medium": "建筑方案",
+      "collection": "塔特林；未建成，构成主义象征",
+      "source_ids": [
+        "WS010",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WA007",
+      "type": "artifact",
+      "name_zh": "工人俱乐部",
+      "name_orig": "Workers' Club",
+      "year": 1925,
+      "creator_ids": [
+        "WP020"
+      ],
+      "medium": "室内/家具",
+      "collection": "罗德钦科；巴黎装饰艺术展",
+      "source_ids": [
+        "WS012",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WA008",
+      "type": "artifact",
+      "name_zh": "《用红色楔子击打白色》",
+      "name_orig": "Beat the Whites with the Red Wedge",
+      "year": 1919,
+      "creator_ids": [
+        "WP021"
+      ],
+      "medium": "海报",
+      "collection": "利西茨基；构成主义政治视觉",
+      "source_ids": [
+        "WS012",
+        "WS025"
+      ]
+    },
+    {
+      "id": "WA009",
+      "type": "artifact",
+      "name_zh": "《黑色正方形》",
+      "name_orig": "Black Square",
+      "year": 1915,
+      "creator_ids": [
+        "WP026"
+      ],
+      "medium": "绘画",
+      "collection": "马列维奇；至上主义起点",
+      "source_ids": [
+        "WS013",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA010",
+      "type": "artifact",
+      "name_zh": "《线性构成》",
+      "name_orig": "Linear Construction",
+      "year": 1943,
+      "creator_ids": [
+        "WP025"
+      ],
+      "medium": "雕塑",
+      "collection": "加博；空间构成",
+      "source_ids": [
+        "WS011",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA011",
+      "type": "artifact",
+      "name_zh": "AEG透平机工厂",
+      "name_orig": "AEG Turbine Factory",
+      "year": 1909,
+      "creator_ids": [
+        "WP012"
+      ],
+      "medium": "建筑",
+      "collection": "柏林；工业建筑里程碑",
+      "source_ids": [
+        "WS004",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WA012",
+      "type": "artifact",
+      "name_zh": "AEG电水壶",
+      "name_orig": "AEG Kettle",
+      "year": 1910,
+      "creator_ids": [
+        "WP012"
+      ],
+      "medium": "产品",
+      "collection": "通用电气；标准化设计",
+      "source_ids": [
+        "WS022",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WA013",
+      "type": "artifact",
+      "name_zh": "维也纳工坊扶手椅",
+      "name_orig": "Wiener Werkstätte Armchair",
+      "year": 1905,
+      "creator_ids": [
+        "WP007"
+      ],
+      "medium": "家具",
+      "collection": "维也纳工坊",
+      "source_ids": [
+        "WS022",
+        "WS035"
+      ]
+    },
+    {
+      "id": "WA014",
+      "type": "artifact",
+      "name_zh": "立方体椅",
+      "name_orig": "Cube Chair",
+      "year": 1910,
+      "creator_ids": [
+        "WP007"
+      ],
+      "medium": "家具",
+      "collection": "霍夫曼；几何构成",
+      "source_ids": [
+        "WS022"
+      ]
+    },
+    {
+      "id": "WA015",
+      "type": "artifact",
+      "name_zh": "格拉斯哥高背椅",
+      "name_orig": "Glasgow High-Back Chair",
+      "year": 1902,
+      "creator_ids": [
+        "WP005"
+      ],
+      "medium": "家具",
+      "collection": "麦金托什；格拉斯哥学派",
+      "source_ids": [
+        "WS022",
+        "WS035"
+      ]
+    },
+    {
+      "id": "WA016",
+      "type": "artifact",
+      "name_zh": "巴黎地铁入口",
+      "name_orig": "Paris Métro Entrances",
+      "year": 1900,
+      "creator_ids": [
+        "WP003"
+      ],
+      "medium": "公共设计",
+      "collection": "吉马德；新艺术经典",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA017",
+      "type": "artifact",
+      "name_zh": "塔塞尔酒店",
+      "name_orig": "Hôtel Tassel",
+      "year": 1893,
+      "creator_ids": [
+        "WP004"
+      ],
+      "medium": "建筑",
+      "collection": "布鲁塞尔；新艺术建筑起点",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA018",
+      "type": "artifact",
+      "name_zh": "新艺术玻璃花瓶",
+      "name_orig": "Art Nouveau Glass Vase",
+      "year": 1900,
+      "creator_ids": [
+        "WP010"
+      ],
+      "medium": "玻璃器",
+      "collection": "盖勒；南锡学派",
+      "source_ids": [
+        "WS027"
+      ]
+    },
+    {
+      "id": "WA019",
+      "type": "artifact",
+      "name_zh": "红屋",
+      "name_orig": "Red House",
+      "year": 1860,
+      "creator_ids": [
+        "WP001"
+      ],
+      "medium": "建筑",
+      "collection": "莫里斯住宅；工艺美术运动",
+      "source_ids": [
+        "WS001",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WA020",
+      "type": "artifact",
+      "name_zh": "萨伏伊别墅",
+      "name_orig": "Villa Savoye",
+      "year": 1931,
+      "creator_ids": [
+        "WP027"
+      ],
+      "medium": "建筑",
+      "collection": "普瓦西；纯粹主义",
+      "source_ids": [
+        "WS015",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA021",
+      "type": "artifact",
+      "name_zh": "新精神馆",
+      "name_orig": "Pavillon de l'Esprit Nouveau",
+      "year": 1925,
+      "creator_ids": [
+        "WP027"
+      ],
+      "medium": "建筑",
+      "collection": "巴黎装饰艺术博览会",
+      "source_ids": [
+        "WS014",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WA022",
+      "type": "artifact",
+      "name_zh": "《新精神》杂志",
+      "name_orig": "L'Esprit Nouveau",
+      "year": 1920,
+      "creator_ids": [
+        "WP028"
+      ],
+      "medium": "期刊",
+      "collection": "纯粹主义理论平台",
+      "source_ids": [
+        "WS014",
+        "WS030"
+      ]
+    },
+    {
+      "id": "WA023",
+      "type": "artifact",
+      "name_zh": "路斯住宅",
+      "name_orig": "Loos House",
+      "year": 1910,
+      "creator_ids": [
+        "WP030"
+      ],
+      "medium": "建筑",
+      "collection": "维也纳；装饰批判实践",
+      "source_ids": [
+        "WS005",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WA024",
+      "type": "artifact",
+      "name_zh": "可口可乐瓶重设计",
+      "name_orig": "Coca-Cola Bottle Redesign",
+      "year": 1930,
+      "creator_ids": [
+        "WP035"
+      ],
+      "medium": "产品",
+      "collection": "罗维；流线型经典",
+      "source_ids": [
+        "WS021",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA025",
+      "type": "artifact",
+      "name_zh": "流线型火车",
+      "name_orig": "Streamlined Locomotive",
+      "year": 1934,
+      "creator_ids": [
+        "WP035"
+      ],
+      "medium": "交通工具",
+      "collection": "罗维；流线型美学",
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA026",
+      "type": "artifact",
+      "name_zh": "贝尔电话机",
+      "name_orig": "Bell Telephone",
+      "year": 1930,
+      "creator_ids": [
+        "WP036"
+      ],
+      "medium": "产品",
+      "collection": "德雷夫斯；人机工程",
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA027",
+      "type": "artifact",
+      "name_zh": "帕伊米奥椅",
+      "name_orig": "Paimio Chair",
+      "year": 1932,
+      "creator_ids": [
+        "WP037"
+      ],
+      "medium": "家具",
+      "collection": "阿尔托；有机现代主义",
+      "source_ids": [
+        "WS022",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA028",
+      "type": "artifact",
+      "name_zh": "珊纳特赛罗市政厅",
+      "name_orig": "Säynätsalo Town Hall",
+      "year": 1952,
+      "creator_ids": [
+        "WP037"
+      ],
+      "medium": "建筑",
+      "collection": "芬兰；有机现代主义",
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WA029",
+      "type": "artifact",
+      "name_zh": "中国椅",
+      "name_orig": "Chinese Chair",
+      "year": 1944,
+      "creator_ids": [
+        "WP038"
+      ],
+      "medium": "家具",
+      "collection": "韦格纳；斯堪的纳维亚",
+      "source_ids": [
+        "WS022"
+      ]
+    },
+    {
+      "id": "WA030",
+      "type": "artifact",
+      "name_zh": "蚂蚁椅",
+      "name_orig": "Ant Chair",
+      "year": 1952,
+      "creator_ids": [
+        "WP039"
+      ],
+      "medium": "家具",
+      "collection": "雅各布森；丹麦现代",
+      "source_ids": [
+        "WS022"
+      ]
+    },
+    {
+      "id": "WA031",
+      "type": "artifact",
+      "name_zh": "Carlton书架",
+      "name_orig": "Carlton Room Divider",
+      "year": 1981,
+      "creator_ids": [
+        "WP031"
+      ],
+      "medium": "家具",
+      "collection": "孟菲斯；索特萨斯",
+      "source_ids": [
+        "WS018",
+        "WS029"
+      ]
+    },
+    {
+      "id": "WA032",
+      "type": "artifact",
+      "name_zh": "Valentine打字机",
+      "name_orig": "Valentine Typewriter",
+      "year": 1969,
+      "creator_ids": [
+        "WP031"
+      ],
+      "medium": "产品",
+      "collection": "Olivetti；波普设计",
+      "source_ids": [
+        "WS029",
+        "WS025"
+      ]
+    },
+    {
+      "id": "WA033",
+      "type": "artifact",
+      "name_zh": "Kandissi沙发",
+      "name_orig": "Kandissi Sofa",
+      "year": 1981,
+      "creator_ids": [
+        "WP032"
+      ],
+      "medium": "家具",
+      "collection": "门迪尼；反设计",
+      "source_ids": [
+        "WS029"
+      ]
+    },
+    {
+      "id": "WA034",
+      "type": "artifact",
+      "name_zh": "母亲住宅",
+      "name_orig": "Vanna Venturi House",
+      "year": 1964,
+      "creator_ids": [
+        "WP044"
+      ],
+      "medium": "建筑",
+      "collection": "文丘里；后现代主义",
+      "source_ids": [
+        "WS017",
+        "WS026"
+      ]
+    },
+    {
+      "id": "WA035",
+      "type": "artifact",
+      "name_zh": "《是什么使今天的家庭如此不同》",
+      "name_orig": "Just what is it that makes today's homes so different?",
+      "year": 1956,
+      "creator_ids": [
+        "WP041"
+      ],
+      "medium": "拼贴",
+      "collection": "汉密尔顿；波普艺术起点",
+      "source_ids": [
+        "WS025"
+      ]
+    },
+    {
+      "id": "WA036",
+      "type": "artifact",
+      "name_zh": "金宝汤罐头",
+      "name_orig": "Campbell's Soup Cans",
+      "year": 1962,
+      "creator_ids": [
+        "WP043"
+      ],
+      "medium": "绘画",
+      "collection": "沃霍尔；波普艺术",
+      "source_ids": [
+        "WS026",
+        "WS025"
+      ]
+    },
+    {
+      "id": "WA037",
+      "type": "artifact",
+      "name_zh": "《无名之作》拼贴",
+      "name_orig": "Untitled Collage",
+      "year": 1952,
+      "creator_ids": [
+        "WP042"
+      ],
+      "medium": "拼贴",
+      "collection": "帕奥洛齐；波普先驱",
+      "source_ids": [
+        "WS025"
+      ]
+    },
+    {
+      "id": "WC001",
+      "type": "concept",
+      "name_zh": "工艺美术运动理念",
+      "name_orig": "Arts and Crafts Ideal",
+      "definition": "手工艺伦理与材料忠实，反对机器生产异化",
+      "proposer_ids": [
+        "WP001",
+        "WP002"
+      ],
+      "period": "1880s–1910s",
+      "source_ids": [
+        "WS001",
+        "WS002",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WC002",
+      "type": "concept",
+      "name_zh": "新艺术运动",
+      "name_orig": "Art Nouveau",
+      "definition": "以自然曲线反对历史主义与工业化",
+      "proposer_ids": [],
+      "period": "1890–1910",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC003",
+      "type": "concept",
+      "name_zh": "维也纳分离派",
+      "name_orig": "Vienna Secession",
+      "definition": "分离传统、面向新时代的艺术主张",
+      "proposer_ids": [
+        "WP009",
+        "WP006"
+      ],
+      "period": "1897–1915",
+      "source_ids": [
+        "WS035"
+      ]
+    },
+    {
+      "id": "WC004",
+      "type": "concept",
+      "name_zh": "总体艺术",
+      "name_orig": "Gesamtkunstwerk",
+      "definition": "各艺术门类统一于空间整体",
+      "proposer_ids": [
+        "WP001",
+        "WP006"
+      ],
+      "period": "1850s–1910s",
+      "source_ids": [
+        "WS001",
+        "WS035"
+      ]
+    },
+    {
+      "id": "WC005",
+      "type": "concept",
+      "name_zh": "类型化",
+      "name_orig": "Typisierung",
+      "definition": "穆特修斯主张以标准类型对抗个性化",
+      "proposer_ids": [
+        "WP011"
+      ],
+      "period": "1914",
+      "source_ids": [
+        "WS003",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC006",
+      "type": "concept",
+      "name_zh": "艺术意志",
+      "name_orig": "Kunstwollen",
+      "definition": "凡·德·维尔德主张个性与工业调和",
+      "proposer_ids": [
+        "WP013"
+      ],
+      "period": "1907",
+      "source_ids": [
+        "WS006",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC007",
+      "type": "concept",
+      "name_zh": "新造型主义",
+      "name_orig": "Neoplasticism",
+      "definition": "以水平垂直与三原色追求纯粹秩序",
+      "proposer_ids": [
+        "WP014"
+      ],
+      "period": "1917–1931",
+      "source_ids": [
+        "WS007",
+        "WS008"
+      ]
+    },
+    {
+      "id": "WC008",
+      "type": "concept",
+      "name_zh": "要素主义",
+      "name_orig": "Elementarism",
+      "definition": "杜斯堡引入对角线打破静态均衡",
+      "proposer_ids": [
+        "WP015"
+      ],
+      "period": "1924–1931",
+      "source_ids": [
+        "WS009"
+      ]
+    },
+    {
+      "id": "WC009",
+      "type": "concept",
+      "name_zh": "至上主义",
+      "name_orig": "Suprematism",
+      "definition": "以纯粹几何形表达绝对感受",
+      "proposer_ids": [
+        "WP026"
+      ],
+      "period": "1915–1920s",
+      "source_ids": [
+        "WS013",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WC010",
+      "type": "concept",
+      "name_zh": "构成主义",
+      "name_orig": "Constructivism",
+      "definition": "艺术服务于社会建设，材料与结构真实",
+      "proposer_ids": [
+        "WP019",
+        "WP021"
+      ],
+      "period": "1915–1930s",
+      "source_ids": [
+        "WS010",
+        "WS011",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WC011",
+      "type": "concept",
+      "name_zh": "生产主义",
+      "name_orig": "Productivism",
+      "definition": "艺术直接介入工业生产",
+      "proposer_ids": [
+        "WP020",
+        "WP021"
+      ],
+      "period": "1920s",
+      "source_ids": [
+        "WS034"
+      ]
+    },
+    {
+      "id": "WC012",
+      "type": "concept",
+      "name_zh": "纯粹主义",
+      "name_orig": "Purism",
+      "definition": "以几何与功能净化立体主义",
+      "proposer_ids": [
+        "WP027",
+        "WP028"
+      ],
+      "period": "1918–1925",
+      "source_ids": [
+        "WS014",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC013",
+      "type": "concept",
+      "name_zh": "机器美学",
+      "name_orig": "Machine Aesthetic",
+      "definition": "承认机器生产并创造相应形式语言",
+      "proposer_ids": [
+        "WP027",
+        "WP029"
+      ],
+      "period": "1910s–1930s",
+      "source_ids": [
+        "WS015",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC014",
+      "type": "concept",
+      "name_zh": "装饰与罪恶",
+      "name_orig": "Ornament and Crime",
+      "definition": "装饰是现代文化的退化，应以功能替代",
+      "proposer_ids": [
+        "WP030"
+      ],
+      "period": "1908",
+      "source_ids": [
+        "WS005",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC015",
+      "type": "concept",
+      "name_zh": "装饰艺术",
+      "name_orig": "Art Deco",
+      "definition": "几何化装饰与奢华材料的折衷现代",
+      "proposer_ids": [],
+      "period": "1925–1939",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC016",
+      "type": "concept",
+      "name_zh": "流线型",
+      "name_orig": "Streamlining",
+      "definition": "以空气动力学形态表达速度与现代",
+      "proposer_ids": [
+        "WP035"
+      ],
+      "period": "1930s–1950s",
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC017",
+      "type": "concept",
+      "name_zh": "有机现代主义",
+      "name_orig": "Organic Modernism",
+      "definition": "以自然材料与人体尺度调和工业形式",
+      "proposer_ids": [
+        "WP037"
+      ],
+      "period": "1930s–1960s",
+      "source_ids": [
+        "WS021",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WC018",
+      "type": "concept",
+      "name_zh": "斯堪的纳维亚设计",
+      "name_orig": "Scandinavian Design",
+      "definition": "民主、简约、自然材料的北欧现代",
+      "proposer_ids": [
+        "WP037",
+        "WP038",
+        "WP039"
+      ],
+      "period": "1940s–1960s",
+      "source_ids": [
+        "WS022",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC019",
+      "type": "concept",
+      "name_zh": "国际主义风格",
+      "name_orig": "International Style",
+      "definition": "玻璃钢与理性规划的普适建筑语言",
+      "proposer_ids": [
+        "WP027"
+      ],
+      "period": "1932–1970s",
+      "source_ids": [
+        "WS016",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WC020",
+      "type": "concept",
+      "name_zh": "波普设计",
+      "name_orig": "Pop Design",
+      "definition": "以大众文化与消费符号挑战精英现代主义",
+      "proposer_ids": [
+        "WP041",
+        "WP042",
+        "WP043"
+      ],
+      "period": "1950s–1960s",
+      "source_ids": [
+        "WS025",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC021",
+      "type": "concept",
+      "name_zh": "反设计",
+      "name_orig": "Anti-Design",
+      "definition": "以观念与色彩批判功能主义教条",
+      "proposer_ids": [
+        "WP032",
+        "WP031"
+      ],
+      "period": "1960s–1970s",
+      "source_ids": [
+        "WS029",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC022",
+      "type": "concept",
+      "name_zh": "孟菲斯美学",
+      "name_orig": "Memphis Aesthetic",
+      "definition": "色彩、装饰、历史符号的折衷新浪潮",
+      "proposer_ids": [
+        "WP031",
+        "WP032"
+      ],
+      "period": "1981–1988",
+      "source_ids": [
+        "WS018",
+        "WS029"
+      ]
+    },
+    {
+      "id": "WC023",
+      "type": "concept",
+      "name_zh": "后现代主义设计",
+      "name_orig": "Postmodern Design",
+      "definition": "以复杂性与矛盾性替代少即是多",
+      "proposer_ids": [
+        "WP044",
+        "WP045"
+      ],
+      "period": "1966–1990s",
+      "source_ids": [
+        "WS017",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WC024",
+      "type": "concept",
+      "name_zh": "形式追随功能",
+      "name_orig": "Form Follows Function",
+      "definition": "功能决定形式的现代主义命题",
+      "proposer_ids": [],
+      "period": "1890s–1930s",
+      "source_ids": [
+        "WS019",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WC025",
+      "type": "concept",
+      "name_zh": "少即是多",
+      "name_orig": "Less is More",
+      "definition": "密尔斯的极简命题",
+      "proposer_ids": [],
+      "period": "1928–1960s",
+      "source_ids": [
+        "WS019",
+        "WS033"
+      ]
+    },
+    {
+      "id": "WC026",
+      "type": "concept",
+      "name_zh": "红色楔子",
+      "name_orig": "Red Wedge",
+      "definition": "构成主义以几何形表达政治动员",
+      "proposer_ids": [
+        "WP021"
+      ],
+      "period": "1919",
+      "source_ids": [
+        "WS012",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WD001",
+      "type": "document",
+      "name_zh": "威尼斯之石",
+      "name_orig": "The Stones of Venice",
+      "author_ids": [
+        "WP002"
+      ],
+      "year": 1853,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS001"
+      ]
+    },
+    {
+      "id": "WD002",
+      "type": "document",
+      "name_zh": "乌有乡消息",
+      "name_orig": "News from Nowhere",
+      "author_ids": [
+        "WP001"
+      ],
+      "year": 1890,
+      "doc_type": "小说",
+      "source_ids": [
+        "WS002"
+      ]
+    },
+    {
+      "id": "WD003",
+      "type": "document",
+      "name_zh": "英国住宅",
+      "name_orig": "Das englische Haus",
+      "author_ids": [
+        "WP011"
+      ],
+      "year": 1904,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS003"
+      ]
+    },
+    {
+      "id": "WD004",
+      "type": "document",
+      "name_zh": "现代建筑",
+      "name_orig": "Der moderne Bau",
+      "author_ids": [
+        "WP012"
+      ],
+      "year": 1909,
+      "doc_type": "文章",
+      "source_ids": [
+        "WS004"
+      ]
+    },
+    {
+      "id": "WD005",
+      "type": "document",
+      "name_zh": "装饰与罪恶",
+      "name_orig": "Ornament und Verbrechen",
+      "author_ids": [
+        "WP030"
+      ],
+      "year": 1908,
+      "doc_type": "文章",
+      "source_ids": [
+        "WS005"
+      ]
+    },
+    {
+      "id": "WD006",
+      "type": "document",
+      "name_zh": "新美学",
+      "name_orig": "Die neue Ästhetik",
+      "author_ids": [
+        "WP013"
+      ],
+      "year": 1907,
+      "doc_type": "文章",
+      "source_ids": [
+        "WS006"
+      ]
+    },
+    {
+      "id": "WD007",
+      "type": "document",
+      "name_zh": "风格派期刊",
+      "name_orig": "De Stijl",
+      "author_ids": [
+        "WP015"
+      ],
+      "year": 1917,
+      "doc_type": "期刊",
+      "source_ids": [
+        "WS007"
+      ]
+    },
+    {
+      "id": "WD008",
+      "type": "document",
+      "name_zh": "新造型主义",
+      "name_orig": "Le Néo-Plasticisme",
+      "author_ids": [
+        "WP014"
+      ],
+      "year": 1920,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS008"
+      ]
+    },
+    {
+      "id": "WD009",
+      "type": "document",
+      "name_zh": "迈向造型建筑",
+      "name_orig": "Tot een beeldende architectuur",
+      "author_ids": [
+        "WP015"
+      ],
+      "year": 1924,
+      "doc_type": "文章",
+      "source_ids": [
+        "WS009"
+      ]
+    },
+    {
+      "id": "WD010",
+      "type": "document",
+      "name_zh": "论材料的创造",
+      "name_orig": "O tvorchestve materiala",
+      "author_ids": [
+        "WP019"
+      ],
+      "year": 1920,
+      "doc_type": "文章",
+      "source_ids": [
+        "WS010"
+      ]
+    },
+    {
+      "id": "WD011",
+      "type": "document",
+      "name_zh": "现实主义宣言",
+      "name_orig": "Realistisches Manifest",
+      "author_ids": [
+        "WP025"
+      ],
+      "year": 1920,
+      "doc_type": "宣言",
+      "source_ids": [
+        "WS011"
+      ]
+    },
+    {
+      "id": "WD012",
+      "type": "document",
+      "name_zh": "用红色楔子击打白色",
+      "name_orig": "Beat the Whites with the Red Wedge",
+      "author_ids": [
+        "WP021"
+      ],
+      "year": 1919,
+      "doc_type": "海报/图版",
+      "source_ids": [
+        "WS012"
+      ]
+    },
+    {
+      "id": "WD013",
+      "type": "document",
+      "name_zh": "从平面到空间",
+      "name_orig": "Ot ploskosti v prostranstvo",
+      "author_ids": [
+        "WP026"
+      ],
+      "year": 1920,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS013"
+      ]
+    },
+    {
+      "id": "WD014",
+      "type": "document",
+      "name_zh": "立体主义之后",
+      "name_orig": "Après le cubisme",
+      "author_ids": [
+        "WP028"
+      ],
+      "year": 1918,
+      "doc_type": "宣言",
+      "source_ids": [
+        "WS014"
+      ]
+    },
+    {
+      "id": "WD015",
+      "type": "document",
+      "name_zh": "走向新建筑",
+      "name_orig": "Vers une architecture",
+      "author_ids": [
+        "WP027"
+      ],
+      "year": 1923,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS015"
+      ]
+    },
+    {
+      "id": "WD016",
+      "type": "document",
+      "name_zh": "国际风格",
+      "name_orig": "The International Style",
+      "author_ids": [
+        "WP044x"
+      ],
+      "year": 1932,
+      "doc_type": "展览图录",
+      "source_ids": [
+        "WS016"
+      ]
+    },
+    {
+      "id": "WD017",
+      "type": "document",
+      "name_zh": "建筑的复杂性与矛盾性",
+      "name_orig": "Complexity and Contradiction in Architecture",
+      "author_ids": [
+        "WP044"
+      ],
+      "year": 1966,
+      "doc_type": "著作",
+      "source_ids": [
+        "WS017"
+      ]
+    },
+    {
+      "id": "WD018",
+      "type": "document",
+      "name_zh": "孟菲斯：设计的新维度",
+      "name_orig": "Memphis: una nuova dimensione del design",
+      "author_ids": [
+        "WP031"
+      ],
+      "year": 1981,
+      "doc_type": "宣言",
+      "source_ids": [
+        "WS018"
+      ]
+    },
+    {
+      "id": "WM001",
+      "type": "movement",
+      "name_zh": "工艺美术运动",
+      "name_orig": "Arts and Crafts Movement",
+      "period": "1880–1920",
+      "founder_ids": [
+        "WP001"
+      ],
+      "location": "英国",
+      "source_ids": [
+        "WS001",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WM002",
+      "type": "movement",
+      "name_zh": "新艺术运动",
+      "name_orig": "Art Nouveau",
+      "period": "1890–1910",
+      "founder_ids": [],
+      "location": "欧洲",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM003",
+      "type": "movement",
+      "name_zh": "格拉斯哥学派",
+      "name_orig": "Glasgow Style",
+      "period": "1890–1910",
+      "founder_ids": [
+        "WP005"
+      ],
+      "location": "格拉斯哥",
+      "source_ids": [
+        "WS035"
+      ]
+    },
+    {
+      "id": "WM004",
+      "type": "movement",
+      "name_zh": "维也纳分离派",
+      "name_orig": "Vienna Secession",
+      "period": "1897–1915",
+      "founder_ids": [
+        "WP009"
+      ],
+      "location": "维也纳",
+      "source_ids": [
+        "WS035"
+      ]
+    },
+    {
+      "id": "WM005",
+      "type": "movement",
+      "name_zh": "维也纳工坊",
+      "name_orig": "Wiener Werkstätte",
+      "period": "1903–1932",
+      "founder_ids": [
+        "WP007"
+      ],
+      "location": "维也纳",
+      "source_ids": [
+        "WS035",
+        "WS022"
+      ]
+    },
+    {
+      "id": "WM006",
+      "type": "movement",
+      "name_zh": "德意志制造联盟",
+      "name_orig": "Deutscher Werkbund",
+      "period": "1907–1934",
+      "founder_ids": [
+        "WP011"
+      ],
+      "location": "德国",
+      "source_ids": [
+        "WS003",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WM007",
+      "type": "movement",
+      "name_zh": "风格派",
+      "name_orig": "De Stijl",
+      "period": "1917–1931",
+      "founder_ids": [
+        "WP015"
+      ],
+      "location": "荷兰",
+      "source_ids": [
+        "WS007",
+        "WS009"
+      ]
+    },
+    {
+      "id": "WM008",
+      "type": "movement",
+      "name_zh": "至上主义",
+      "name_orig": "Suprematism",
+      "period": "1915–1925",
+      "founder_ids": [
+        "WP026"
+      ],
+      "location": "俄国",
+      "source_ids": [
+        "WS013",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WM009",
+      "type": "movement",
+      "name_zh": "构成主义",
+      "name_orig": "Constructivism",
+      "period": "1915–1932",
+      "founder_ids": [],
+      "location": "俄国",
+      "source_ids": [
+        "WS010",
+        "WS011",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WM010",
+      "type": "movement",
+      "name_zh": "呼捷玛斯",
+      "name_orig": "VKhUTEMAS",
+      "period": "1920–1930",
+      "founder_ids": [],
+      "location": "莫斯科",
+      "source_ids": [
+        "WS034"
+      ]
+    },
+    {
+      "id": "WM011",
+      "type": "movement",
+      "name_zh": "纯粹主义",
+      "name_orig": "Purism",
+      "period": "1918–1925",
+      "founder_ids": [
+        "WP028"
+      ],
+      "location": "法国",
+      "source_ids": [
+        "WS014",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WM012",
+      "type": "movement",
+      "name_zh": "装饰艺术",
+      "name_orig": "Art Deco",
+      "period": "1925–1939",
+      "founder_ids": [],
+      "location": "法国/美国",
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM013",
+      "type": "movement",
+      "name_zh": "国际主义风格",
+      "name_orig": "International Style",
+      "period": "1932–1970",
+      "founder_ids": [],
+      "location": "美国/欧洲",
+      "source_ids": [
+        "WS016",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WM014",
+      "type": "movement",
+      "name_zh": "乌尔姆设计学院",
+      "name_orig": "Hochschule für Gestaltung Ulm",
+      "period": "1953–1968",
+      "founder_ids": [],
+      "location": "乌尔姆",
+      "source_ids": [
+        "WS033",
+        "WS036"
+      ]
+    },
+    {
+      "id": "WM015",
+      "type": "movement",
+      "name_zh": "斯堪的纳维亚设计",
+      "name_orig": "Scandinavian Design",
+      "period": "1940–1965",
+      "founder_ids": [],
+      "location": "北欧",
+      "source_ids": [
+        "WS022",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM016",
+      "type": "movement",
+      "name_zh": "波普设计",
+      "name_orig": "Pop Design",
+      "period": "1955–1970",
+      "founder_ids": [],
+      "location": "英国/美国",
+      "source_ids": [
+        "WS025",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM017",
+      "type": "movement",
+      "name_zh": "反设计",
+      "name_orig": "Anti-Design",
+      "period": "1960–1975",
+      "founder_ids": [],
+      "location": "意大利",
+      "source_ids": [
+        "WS029",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM018",
+      "type": "movement",
+      "name_zh": "孟菲斯集团",
+      "name_orig": "Memphis Milano",
+      "period": "1981–1988",
+      "founder_ids": [
+        "WP031"
+      ],
+      "location": "米兰",
+      "source_ids": [
+        "WS018",
+        "WS029"
+      ]
+    },
+    {
+      "id": "WM019",
+      "type": "movement",
+      "name_zh": "后现代主义设计",
+      "name_orig": "Postmodern Design",
+      "period": "1966–1995",
+      "founder_ids": [
+        "WP044"
+      ],
+      "location": "美国/欧洲",
+      "source_ids": [
+        "WS017",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WM020",
+      "type": "movement",
+      "name_zh": "包豪斯",
+      "name_orig": "Bauhaus",
+      "period": "1919–1933",
+      "founder_ids": [],
+      "location": "德国",
+      "source_ids": [
+        "WS033",
+        "WS036"
+      ]
+    },
+    {
+      "id": "WV001",
+      "type": "event",
+      "name_zh": "水晶宫博览会",
+      "name_orig": "水晶宫博览会",
+      "date": "1851",
+      "location": "伦敦",
+      "participant_ids": [],
+      "source_ids": [
+        "WS020",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WV002",
+      "type": "event",
+      "name_zh": "工艺美术运动兴起",
+      "name_orig": "工艺美术运动兴起",
+      "date": "1880",
+      "location": "英国",
+      "participant_ids": [],
+      "source_ids": [
+        "WS001",
+        "WS020"
+      ]
+    },
+    {
+      "id": "WV003",
+      "type": "event",
+      "name_zh": "巴黎世博会新艺术亮相",
+      "name_orig": "巴黎世博会新艺术亮相",
+      "date": "1900",
+      "location": "巴黎",
+      "participant_ids": [],
+      "source_ids": [
+        "WS027"
+      ]
+    },
+    {
+      "id": "WV004",
+      "type": "event",
+      "name_zh": "德意志制造联盟成立",
+      "name_orig": "德意志制造联盟成立",
+      "date": "1907",
+      "location": "慕尼黑",
+      "participant_ids": [],
+      "source_ids": [
+        "WS003",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WV005",
+      "type": "event",
+      "name_zh": "制造联盟科隆论战",
+      "name_orig": "制造联盟科隆论战",
+      "date": "1914",
+      "location": "科隆",
+      "participant_ids": [
+        "WP013"
+      ],
+      "source_ids": [
+        "WS003",
+        "WS006",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WV006",
+      "type": "event",
+      "name_zh": "《风格派》创刊",
+      "name_orig": "《风格派》创刊",
+      "date": "1917",
+      "location": "莱顿",
+      "participant_ids": [
+        "WP015"
+      ],
+      "source_ids": [
+        "WS007"
+      ]
+    },
+    {
+      "id": "WV007",
+      "type": "event",
+      "name_zh": "第三国际纪念塔方案",
+      "name_orig": "第三国际纪念塔方案",
+      "date": "1919",
+      "location": "彼得格勒",
+      "participant_ids": [
+        "WP019"
+      ],
+      "source_ids": [
+        "WS010",
+        "WS034"
+      ]
+    },
+    {
+      "id": "WV008",
+      "type": "event",
+      "name_zh": "现实主义宣言发表",
+      "name_orig": "现实主义宣言发表",
+      "date": "1920",
+      "location": "莫斯科",
+      "participant_ids": [
+        "WP025"
+      ],
+      "source_ids": [
+        "WS011"
+      ]
+    },
+    {
+      "id": "WV009",
+      "type": "event",
+      "name_zh": "巴黎装饰艺术博览会",
+      "name_orig": "巴黎装饰艺术博览会",
+      "date": "1925",
+      "location": "巴黎",
+      "participant_ids": [],
+      "source_ids": [
+        "WS027",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WV010",
+      "type": "event",
+      "name_zh": "新精神馆建成",
+      "name_orig": "新精神馆建成",
+      "date": "1925",
+      "location": "巴黎",
+      "participant_ids": [
+        "WP027"
+      ],
+      "source_ids": [
+        "WS014",
+        "WS019"
+      ]
+    },
+    {
+      "id": "WV011",
+      "type": "event",
+      "name_zh": "MoMA国际风格展",
+      "name_orig": "MoMA国际风格展",
+      "date": "1932",
+      "location": "纽约",
+      "participant_ids": [],
+      "source_ids": [
+        "WS016"
+      ]
+    },
+    {
+      "id": "WV012",
+      "type": "event",
+      "name_zh": "布鲁塞尔世博会",
+      "name_orig": "布鲁塞尔世博会",
+      "date": "1958",
+      "location": "布鲁塞尔",
+      "participant_ids": [],
+      "source_ids": [
+        "WS021"
+      ]
+    },
+    {
+      "id": "WV013",
+      "type": "event",
+      "name_zh": "意大利反设计运动兴起",
+      "name_orig": "意大利反设计运动兴起",
+      "date": "1966",
+      "location": "佛罗伦萨/米兰",
+      "participant_ids": [],
+      "source_ids": [
+        "WS029",
+        "WS021"
+      ]
+    },
+    {
+      "id": "WV014",
+      "type": "event",
+      "name_zh": "孟菲斯集团成立",
+      "name_orig": "孟菲斯集团成立",
+      "date": "1981",
+      "location": "米兰",
+      "participant_ids": [
+        "WP031"
+      ],
+      "source_ids": [
+        "WS018",
+        "WS029"
+      ]
+    },
+    {
+      "id": "WV015",
+      "type": "event",
+      "name_zh": "乌尔姆设计学院关闭",
+      "name_orig": "乌尔姆设计学院关闭",
+      "date": "1968",
+      "location": "乌尔姆",
+      "participant_ids": [],
+      "source_ids": [
+        "WS033"
+      ]
+    }
+  ],
+  "count": 162
+}
